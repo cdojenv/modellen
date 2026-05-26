@@ -84,7 +84,7 @@ Een begrippenkader heeft zelf minimaal een code, naam, toelichting, versie en ve
 
 Bron: JAGA Gegevenstyperingsbeleid [[Gegevenstyperingsbeleid]], Kerndepartement J&V [[KDJV]], NL-SBB - Standaard voor het beschrijven van begrippen [[NL-SBB]]
 
-Gerelateerd: [begrippen](#begrippen), [Beschouwingsdomein](#beschouwingsdomein)
+Gerelateerd: [Beschouwingsdomein](#beschouwingsdomein), [begrippen](#begrippen)
 
 Voorbeeld(en): Een voorbeeld is het begrippenkader voor de Gegevenstypering waar dit voorbeeld deel van uitmaakt.
 
@@ -479,7 +479,7 @@ Toelichting: Een domeinrelatieverbintenis op een domeinrelatietype geeft aan dat
 
 Bron: Kerndepartement J&V [[KDJV]]
 
-Gerelateerd: [roltype](#roltype), [Minimale cardinaliteit](#minimale-cardinaliteit), [Domeinobjecttype](#domeinobjecttype), [Domeinrelatietype](#domeinrelatietype), [Maximale cardinaliteit](#maximale-cardinaliteit)
+Gerelateerd: [Minimale cardinaliteit](#minimale-cardinaliteit), [roltype](#roltype), [Domeinobjecttype](#domeinobjecttype), [Domeinrelatietype](#domeinrelatietype), [Maximale cardinaliteit](#maximale-cardinaliteit)
 
 Voorbeeld(en): Op het domeinrelatietype "collega" doet domeinobjecttype "medewerker" mee in de rol "eerste collega" met cardinaliteit van 1 t/m N. Domeinobjecttype "medewerker" doet ook mee op hetzelfde domeinrelatietype met de rol "tweede collega" met opnieuw een cardinaliteit van minimaal 1 en maximaal N. Een eerste collega heeft in dit voorbeeld dus altijd minimaal een andere collega, en mogelijk zijn alle medewerkers in het bedrijf collega's van elkaar.
 
@@ -850,7 +850,7 @@ Toelichting: In principe is de intrinsieke betekenis van gegevens afleidbaar uit
 
 Bron: JAGA Gegevenstyperingsbeleid [[Gegevenstyperingsbeleid]]
 
-Gerelateerd: [gegevensmodellering](#gegevensmodellering), [Normatieve betekenis](#normatieve-betekenis), [praktische betekenis](#praktische-betekenis), [Intrinsieke betekenis](#intrinsieke-betekenis)
+Gerelateerd: [Normatieve betekenis](#normatieve-betekenis), [praktische betekenis](#praktische-betekenis), [Intrinsieke betekenis](#intrinsieke-betekenis), [gegevensmodellering](#gegevensmodellering)
 
 ### Herleidbaarheid normatieve betekenis
 
@@ -927,20 +927,25 @@ Gerelateerd: [Normatieve betekenis](#normatieve-betekenis), [Pragmatische beteke
 > Een juridische classificatie is een classificatie die aangeeft bij een [begrip](#begrip) welk soort rechtsbegrip bedoeld wordt.
 
 Toelichting: De rechtsbegrippen zijn o.a.:
-- Rechtsfeit
+- Rechtsfeit (Rechtsfeittype: discretionaire of gebonden bevoegdheid)
 - Rechtsgevolgen
 - Rechtsobject
 - Rechtssubject
-- Rechtsbetrekking
+- Rechtsbetrekking (of Rechtsbetrekkingtype: recht of plicht)
 - Voorwaarde
 - Variabele
 - Parameter
 - Waarde
 - Afleidingsregel
 - Tijdsaanduiding
-Deze worden hier niet verder uitgewerkt, zie de bronnen voor meer informatie.
 
-Bron: , 
+Nog te duiden:
+- Doel
+- Locatie
+- Connector
+- Vorm
+
+Bron: , hoofdstuk 4, “Het juridische analyseschema”, tabel 4.1 “Overzicht van de klassen”, [[Wendbaarwetgeven]]
 
 Gerelateerd: [Begrip](#begrip)
 
@@ -1291,7 +1296,7 @@ Toelichting: Het semantisch model legt de normatieve betekenislaag vast: het bes
 
 Bron: JAGA Gegevenstyperingsbeleid [[Gegevenstyperingsbeleid]]
 
-Gerelateerd: [praktische betekenis](#praktische-betekenis), [Beschouwingsdomein](#beschouwingsdomein), [Normatieve betekenis](#normatieve-betekenis), [wet en regelgeving](#wet-en-regelgeving), [Uitvoeringsregel](#uitvoeringsregel), [Gegevenstype](#gegevenstype)
+Gerelateerd: [Beschouwingsdomein](#beschouwingsdomein), [Normatieve betekenis](#normatieve-betekenis), [wet en regelgeving](#wet-en-regelgeving), [praktische betekenis](#praktische-betekenis), [Uitvoeringsregel](#uitvoeringsregel), [Gegevenstype](#gegevenstype)
 
 ### Semantische interoperabiliteit
 

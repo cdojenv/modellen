@@ -361,7 +361,7 @@
 |-|-|
 |Eigenschap van|[Classificatietype](#TClassificatietype)|
 |Type|[classificatietypenaam](#Tclassificatietypenaam)|
-|Mogelijke waarden|Classificatie BIV Vertrouwelijkheid; Classificatie AKI-gegevens; Classificatie Gerechtelijke Strafgegevens; Classificatie Justitiële Gegevens; Classificatie Basisbeveiligingsniveau (BBN); Classificatie Politiegegevens; Classificatie Rubriceringsniveau; Classificatie Vitaal Belang; Classificatie Persoonsgegevens; Classificatie BIV Integriteit; Classificatie Verantwoordingsbelang; Classificatie Tenuitvoerleggingsgegevens; Classificatie BIV Beschikbaarheid; Classificatie Continuïteitsbelang; Classificatie Strafvorderlijke Gegevens|
+|Mogelijke waarden|Classificatie Basisbeveiligingsniveau (BBN); Classificatie AKI-gegevens; Classificatie BIV Beschikbaarheid; Classificatie BIV Integriteit; Classificatie Tenuitvoerleggingsgegevens; Classificatie Vitaal Belang; Classificatie Politiegegevens; Classificatie BIV Vertrouwelijkheid; Classificatie Verantwoordingsbelang; Classificatie Rubriceringsniveau; Classificatie Strafvorderlijke Gegevens; Classificatie Persoonsgegevens; Classificatie Continuïteitsbelang; Classificatie Justitiële Gegevens; Classificatie Gerechtelijke Strafgegevens|
 
 ## Classificerend attribuuttype {#TClassificerend-attribuuttype}
 
@@ -627,7 +627,7 @@
 |-|-|
 |Eigenschap van|[Gegevenskwaliteit Rol](#TGegevenskwaliteit-Rol)|
 |Type|[gegevenskwaliteitrolnaam](#Tgegevenskwaliteitrolnaam)|
-|Mogelijke waarden|gegevensmanager; gegevenskwaliteitscontroleur; gegevensverantwoordelijke; data steward; gegevensmodelleur|
+|Mogelijke waarden|data steward; gegevensmanager; gegevenskwaliteitscontroleur; gegevensverantwoordelijke; gegevensmodelleur|
 
 ## Gegevensmodelleur {#TGegevensmodelleur}
 

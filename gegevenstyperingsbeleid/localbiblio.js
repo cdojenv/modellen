@@ -90,6 +90,10 @@ var localBiblio = {
     title: "Web Ontology Language",
     href: "https://www.w3.org/TR/2012/REC-owl2-primer-20121211/#What_is_OWL_2.3F",
   },
+  "Wendbaarwetgeven": {
+    title: "Wendbaar Wetgeven: de wetgever als systeembeheerder",
+    href: "https://research.vu.nl/en/publications/wendbaar-wetgeven/",
+  },
   "WikipediaERM": {
     title: "ERM (Wikipedia)",
     href: "https://en.wikipedia.org/wiki/Entity%E2%80%93relationship_model",

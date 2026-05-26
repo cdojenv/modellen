@@ -1,5 +1,14 @@
 # Wijzigingen t.o.v. vorige versie(s)
 
+## Versie 1.0.2
+
+In deze versie zijn de volgende zaken opgelost/aangepast t.o.v. de vorige versie:
+
+Logisch model:
+
+- De logische modellen ontbraken geheel. Deze zijn nu alsnog toegevoegd.
+
+
 ## Versie 1.0.1
 
 In deze versie zijn de volgende zaken opgelost/aangepast t.o.v. de vorige versie:
