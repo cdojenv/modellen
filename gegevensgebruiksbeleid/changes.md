@@ -1,12 +1,12 @@
 # Wijzigingen t.o.v. vorige versie(s)
 
-## Versie 0.8.0
+## Versie 0.9.5
 
-Dit is de initiële versie.
+Deze versie is gebaseerd op het voorlopig beleid v0.9.5
 
 Begrippenkader:
 
-- Uitgebreid met alle relevante begrippen uit het beleid v0.42.
+- Uitgebreid met alle relevante begrippen uit het beleid v0.9.5.
 
 Logisch en conceptueel model:
 

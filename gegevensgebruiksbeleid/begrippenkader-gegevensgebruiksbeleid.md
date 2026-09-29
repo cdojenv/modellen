@@ -2,6 +2,22 @@
 
 ## Begrippenkader gegevensgebruik
 
+### AI-systeem
+
+Alternatieve aanduiding: *Kunstmatige Intelligentiesysteem*
+
+> Een op een machine gebaseerd systeem dat is ontworpen om met verschillende niveaus van autonomie te werken en dat na het inzetten ervan aanpassingsvermogen kan vertonen, en dat, voor expliciete of impliciete doelstellingen, uit de ontvangen input afleidt hoe output te genereren.
+
+Toelichting: Output zoals voorspellingen, inhoud, aanbevelingen of beslissingen die van invloed kunnen zijn op fysieke of virtuele omgevingen.
+
+AI is software die is ontwikkeld aan de hand van een of meer technieken en benaderingen, die voor een bepaalde reeks door mensen gedefinieerde doelstellingen een resultaat kan genereren, zoals inhoud, voorspellingen, aanbevelingen of beslissingen. Deze kunnen van invloed zijn op de omgeving waarmee interactie plaatsvindt tussen de software en de betrokkenen.
+
+*De definitie is afkomstig uit de AI Act. De toelichting komt voor een groot gedeelte uit het Model DPIA Rijksdienst.
+
+Deze definitie zal worden vervangen door de definitie uit het algoritmebeleid zodra dat definitief is.*
+
+Bron: paragraaf 3.4, pagina 29, paragraaf 3.4, pagina 29, Model [[ModelDPIARijksdienst]] [[DPIA]], artikel 3, lid 1, [[AIAct]]
+
 ### Aanvullend kader
 
 > Een kader dat van toepassing is op een gegevensverwerking.
@@ -11,6 +27,36 @@ Toelichting: Het betreft kaders die voortvloeien uit wet- en regelgeving, beleid
 Bron: JAGA Gegevensgebruiksbeleid [[Gegevensgebruiksbeleid]]
 
 Voorbeeld(en): Dit kunnen onder meer kaders zijn op het gebied van sectorspecifieke wetgeving, openbaarmaking of hergebruik.
+
+### Algoritme
+
+> Een set van regels en instructies die een computer geautomatiseerd volgt bij het maken van berekeningen om een probleem op te lossen of een vraag te beantwoorden.
+
+Toelichting: Algoritmen bestaan uit een reeks, meestal wiskundige, instructies. Wanneer deze instructies een bepaalde input krijgen, dan gaat deze door deze instructies heen en er volgt een output op basis van die instructies. Dit soort algoritme bevat vooral rekenregels. Andere soorten algoritmen bevatten vooral bedrijfsregels die bepalen wat wel en niet mag, of procesregels die de voortgang van een proces beschrijven. 
+
+De regels in een algoritme kunnen zijn afgeleid van gegevens ("getraind") en/of het algoritme kan adaptief zijn. Zo'n algoritme noemen we vaak "AI".
+
+*Deze definitie zal worden vervangen door de definitie uit het algoritmebeleid zodra dat definitief is.*
+
+Bron: Model DPIA Rijksdienst v3.0, mei 2023 Model DPIA Rijksdienst [[ModelDPIARijksdienst]], Het Algoritmeregister van de Nederlandse overheid [[Algoritmeregister]]
+
+Voorbeeld(en): Een recept voor een gerecht, de manier om een staartdeling op te lossen, een beschrijving van de stappen in een proces, een reeks regels die leiden tot een risicoscore.
+
+### Algoritmische toepassing
+
+> Een op software gebaseerd systeem waarin één of meer [algoritme](#algoritme)n zijn geïmplementeerd en dat invoergegevens geautomatiseerd verwerkt en output genereert voor gebruik bij de uitvoering of ondersteuning van een taak of werkproces.
+
+Toelichting: Het gaat dus om een concreet systeem, wat gebruik maakt van algoritmen, en waarin zowel eenvoudige beslisregels als statistische en zelflerende methoden kunnen worden ingezet voor zowel operationele als besluitvormende en generatieve toepassingen. De toepassing hoeft niet daadwerkelijk in gebruik te zijn.
+
+Onder “output” kan bijvoorbeeld worden verstaan: berekeningen, classificaties, scores, voorspellingen, selecties, aanbevelingen, gegenereerde "content" zoals film, illustraties en gesproken woord of muziek, en beslissingen.
+
+*Deze definitie zal worden vervangen door de definitie uit het algoritmebeleid zodra dat definitief is.*
+
+Bron: Kerndepartement J&V [[KDJV]], 
+
+Gerelateerd: [Algoritme](#algoritme)
+
+Voorbeeld(en): SyRI (Systeem Risico Indicatie), fraudebestrijdingsalgoritme DUO, Aanslag inkomstenbelasting.
 
 ### Bedrijfsfunctie
 
@@ -60,7 +106,7 @@ Voorbeeld(en): Een voorbeeld is het begrippenkader waar dit voorbeeld deel van u
 
 ### Beperkingsgrond
 
-> Een beperkingsgrond is een grondslag voor het beperken van (in dit geval) de openbaarheid of het gebruik van een [informatieobject](), dus een verwijzing naar de relevante wet- en regelgeving, en het artikel, lid en subonderdeel.
+> Een beperkingsgrond is een grondslag voor het beperken van (in dit geval) de openbaarheid of het gebruik van een [informatieobject](#informatieobject), dus een verwijzing naar de relevante wet- en regelgeving, en het artikel, lid en subonderdeel.
 
 Toelichting: De nieuwe Archiefwet noemt dertien specifieke gronden op basis waarvan documenten een beperking aan de openbaarheid kunnen krijgen: de beperkingsgronden. Daarnaast kennen andere wetten zoals de Woo ook gronden waarop openbaarmaking kan worden beperkt, soms voor het gehele informatieobject, soms voor een deel ervan.
 
@@ -68,7 +114,7 @@ Daarnaast zijn er verschillende wetten die beperkingen opleggen aan het gebruik 
 
 Bron: kennisbank, openbaarheidsbeperkingen, [[NationaalArchief]]
 
-Gerelateerd: [informatieobject](#informatieobject)
+Gerelateerd: [Informatieobject](#informatieobject)
 
 Voorbeeld(en): Artikel 7.2.1.c, Bescherming van vertrouwelijke bedrijfs- en fabricagegegevens, is een beperkingsgrond.
 
@@ -83,6 +129,24 @@ Toelichting: Een beperkingsregime is de wet- en regelgeving die de geheimhouding
 Bron: kennisbank, juridisch kader, [[NationaalArchief]]
 
 Voorbeeld(en): Voorbeelden van beperking- of geheimhoudingregimes zijn o.a. : AVG/UAVG voor persoonsgegevens, WPG voor politiegegevens, Wjsg voor justitiële gegevens, de AWR art 67 voor fiscale gegevens, de Wiv 2017 voor staatsgeheimen, de VIR/VIRBI voor gerubriceerde informatie en de gemeentewet voor bestuurlijke geheimhouding. Archiefwet artikel 7, lid 2 is ook een voorbeeld.
+
+### Besluit
+
+> Een besluit is een schriftelijke beslissing van een bestuursorgaan, inhoudende een publiekrechtelijke rechtshandeling. Een kenmerk van een besluit is dat het eenzijdig door het bestuursorgaan worden vastgesteld.
+
+Toelichting: De Algemene wet bestuursrecht (Awb), waarin de term een kernbegrip is, definieert "besluit" in haar artikel 1:3. Deze wet geeft regels voor de voorbereiding, de motivering en de bekendmaking van besluiten, en voor bezwaar en beroep tegen besluiten. Om een ontvankelijk bezwaar in te dienen tegen een overheidsbeslissing, dient er sprake te zijn van een besluit in de zin van de Awb.
+
+Bron: Algemene Wet Bestuursrecht [[AWB]]
+
+### Besluit Beperking Openbaarheid (BBO)
+
+Alternatieve aanduiding: *Openbaarmakingsbeperkingbesluit*
+
+> Het besluit waarmee een [openbaarmakingsbeperking](#openbaarmakingsbeperking) wordt opgelegd.
+
+Bron: , artikel 1.3, [[AWB]], , Website Nationaal Archief [[NationaalArchief]]
+
+Gerelateerd: [Openbaarmakingsbeperking](#openbaarmakingsbeperking)
 
 ### Betrokkene
 
@@ -102,7 +166,7 @@ Toelichting: Betrokkenen zijn dus de natuurlijke personen over wie de gegevens g
 
 Bron: Kerndepartement J&V [[KDJV]]
 
-Gerelateerd: [Gegevensverwerking](#gegevensverwerking), [Betrokkene](#betrokkene)
+Gerelateerd: [Betrokkene](#betrokkene), [Gegevensverwerking](#gegevensverwerking)
 
 ### Classificatie
 
@@ -111,6 +175,48 @@ Gerelateerd: [Gegevensverwerking](#gegevensverwerking), [Betrokkene](#betrokkene
 Toelichting: Een classificatie wordt gekenmerkt door een naam (of onderwerp), de categorie en een vastgestelde definitie (het is niet slechts een lijstje met waarden).
 
 Bron: Kerndepartement J&V [[KDJV]]
+
+### Continuïteitsbelang: bijdragend
+
+> De organisatie heeft deze zaken nodig om haar primaire taken efficiënt en effectief uit te voeren.
+
+Toelichting: De kritieke en strategische taken blijven doorgaan zonder deze zaken, maar de efficiency en effectiviteit worden (veel) lager.
+
+Bron: Kerndepartement J&V [[KDJV]]
+
+### Continuïteitsbelang: kritisch strategisch
+
+> De organisatie ontleent haar bestaansrecht aan het uitvoeren van de taken en/of het betreft een maatschappelijk vitaal proces.
+
+Toelichting: Als deze zaken uitvallen, heeft dat potentieel grote impact op de organisatie, burgers, de verantwoordelijken en de medewerkers.
+
+Bron: Kerndepartement J&V [[KDJV]]
+
+### Continuïteitsbelang: ondersteunend
+
+> De organisatie heeft deze zaken nodig om haar processen efficiënter en effectiever uit te voeren, maar kan ook langere tijd zonder deze zaken.
+
+Toelichting: Het gaat om gegevens, systemen en activiteiten waaraan de typering ‘handig om te hebben’ kan worden toegekend, of die een niet-kritisch proces ondersteunen, maar bij uitval weinig impact hebben.
+
+Bron: Kerndepartement J&V [[KDJV]]
+
+### Continuïteitsbelang: strategisch
+
+> Deze zaken hebben een directe relatie met het uitvoeren van de doelstellingen van de organisatie en/of met wettelijke taken. Het ontbreken of uitvallen hiervan heeft op korte termijn gevolgen voor de kritisch strategische processen zelf.
+
+Toelichting: Alhoewel strategische zaken niet kritiek zijn, zorgen ze er op korte termijn voor dat de kritieke zaken ook uitvallen.
+
+Bron: Kerndepartement J&V [[KDJV]]
+
+Voorbeeld(en): Het kunnen ontvangen en versturen van (elektronische) berichten is in veel organisaties strategisch, maar vaak niet kritisch strategisch.
+
+### DPIA
+
+> Een DPIA is een Data Protection Impact Assessment of Gegevensbeschermingseffectbeoordeling (GEB). Een DPIA is een wettelijk verplicht instrument om vooraf de privacyrisico's van een gegevensverwerking in kaart te brengen en te verkleinen.
+
+Toelichting: Dit assessment brengt een verwerking in kaart en legt vast of en in welke mate fundamentele mensenrechten risico lopen om te worden geschonden door een verwerking van persoonsgegevens, en welke mitigerende maatregelen daarvoor moeten worden getroffen.
+
+Bron: Autoriteit Persoonsgegevens - DPIA APDPIA [[APDPIA]]
 
 ### Deelprocestype
 
@@ -142,37 +248,89 @@ Toelichting: Hergebruik is vooral relevant in de context van gegevensverwerking 
 
 Bron: artikel 50, [[AVG]]
 
+### Domeinobject
+
+Alternatieve aanduiding: *Object*
+
+> Een domeinobject is een onderscheidbaar iets in het beschouwde domein.
+
+Toelichting: Met 'iets in het beschouwde domein' wordt bedoeld dat het om een onderwerpvan gesprek (een ding, een iets) gaat binnen een discipline of beschouwingsdomein. Een domeinobject is daarbij niet altijd fysiek, het kunnen ook digitale, virtuele en conceptuele dingen zijn zoals kadastrale percelen, (maatschappelijke) activiteiten en processen. Hoe een 'onderscheidbaar iets' als een domeinobject beschouwd wordt, hangt af van het beschouwingsdomein waarvoor het relevant is. Zo wordt de gebouwde omgeving in het ene domein beschouwd als een verzameling gebouwen terwijl een ander domein daarin panden onderscheidt. Een domeinobject is voor een domein relevant als eigenschappen (kenmerken) daarvan van belang zijn voor het functioneren van dat domein.
+
+Een domeinobject wordt ook wel een exemplaar of instantie van een domeinobjecttype genoemd (vele soortgelijke exemplaren samen zijn getypeerd naar een domeinobjecttype).
+
+*Een domeinobject is geen modelelement in een conceptueel informatiemodel. Een domeinobjecttype is wel een modelelement in een conceptueel informatiemodel.*
+
+Bron: MIM - Metamodel Informatie Modellering v1.2 (juni 2024) [[MIM]], JAGA Gegevenstyperingsbeleid [[Gegevenstyperingsbeleid]]
+
+### Elementair gegeven
+
+Alternatieve aanduiding: *Uitspraak*
+
+> Een elementair gegeven is een vastgelegde uitspraak over hetzij een getypeerde eigenschap van een [domeinobject](#domeinobject) dan wel een getypeerde relatie tussen [domeinobject](#domeinobject)en.
+
+Toelichting: Kenmerkend aan een elementair gegeven zijn dan ook de volgende eigenschappen:
+
+* Het is vastgelegd (in steen, papier, digitaal);
+* Het is een uitspraak (gedaan door iemand, gemeten door een sensor, etc);
+* Het gaat over een eigenschap van een object (of relatie daartussen), met andere woorden: gegevens gaan over iets anders.
+
+*Uitspraak*
+
+Bron: JAGA Gegevenstyperingsbeleid [[Gegevenstyperingsbeleid]]
+
+Gerelateerd: [Domeinobject](#domeinobject)
+
+Voorbeeld(en): Joop is geboren op 12 januari 1950. Ronald heeft blauwe ogen. Ronald is de collega van Mohammed.
+
+### Extern
+
+> Met extern bedoelen we bij een [mogelijk interne of externe gegevensverwerking](#mogelijk-interne-of-externe-gegevensverwerking) dat de verwerking plaatsvind bij meerdere rechtspersonen.
+
+Bron: 
+
+Gerelateerd: [Mogelijk interne of externe gegevensverwerking](#mogelijk-interne-of-externe-gegevensverwerking)
+
 ### Geautomatiseerde besluitvorming
 
-> Geautomatiseerde besluitvorming is het nemen van besluiten met technologische middelen, zonder betekenisvolle menselijke tussenkomst.
+> Geautomatiseerde besluitvorming is het nemen van besluiten met technologische middelen zoals een [AI-systeem](#ai-systeem) of [algoritmische toepassing](#algoritmische-toepassing), zonder betekenisvolle menselijke tussenkomst.
 
 Toelichting: We maken hier geen verschil tussen geautomatiseerde verwerking zonder enige menselijke tussenkomst, of met enige tussenkomst die uiteindelijk geen invloed heeft op het eindresultaat. Beide vallen onder geautomatiseerde besluitvorming.
 
 Indien geautomatiseerde besluitvorming voor betrokkenen tot rechtsgevolgen leidt of hen anderszins in aanmerkelijke mate treft, dan is dat in beginsel verboden.
 
-*Deze definitie is afgeleid uit de definitie van 'Uitsluitend geautomatiseerde besluitvorming' in de Richtsnoeren. In overleg met het Privacyteam CIO Rijk is hier geautomatiseerde besluitvorming van gemaakt.*
+*Deze definitie is afgeleid uit de definitie van 'Uitsluitend geautomatiseerde besluitvorming' in de Richtsnoeren. In overleg met het Privacyteam CIO Rijk is hier geautomatiseerde besluitvorming van gemaakt. Voor het gegevensgebruiksbeleid is deze verbijzonderd tot besluitvorming door een AI-systeem of algoritmische toepassing.*
 
 Bron: Informatiemodellen voor de DPIA en pre-scan DPIA op basis van het model DPIA en pre-scan DPIA Rijksdienst [[DPIA]]
 
+Gerelateerd: [Algoritmische toepassing](#algoritmische-toepassing), [AI-systeem](#ai-systeem)
+
+Voorbeeld(en): De sluiting van de Maeslant-kering bij slecht weer en hoog water, het scannen en afwijzen of selecteren van CV's, automatische berekening verzekeringspremie, winkelprijzen op websites gebaseerd op winkelgedrag, acceptatie kredietaanvraag op basis van kredietscores, etc.
+
 ### Gebruiksafspraak
 
-> Een afspraak omtrent het gebruik van de gegevens in de gegevensverwerking.
+Alternatieve aanduiding: *Uitvoeringsregel*
 
-Toelichting: Dit betreft de afspraken waar partijen die de gegevens gebruiken, zoals derde partijen, verwerkers, et cetera, zich aan dienen te houden tijdens het gegevensgebruik.
+> Een afspraak omtrent het gebruik van de gegevens in de gegevensverwerking. Als dit formeel wordt vastgelegd wordt het [aanvullend kader](#aanvullend-kader).
+
+Toelichting: Dit betreft de afspraken en uitvoeringsregels waar partijen die de gegevens gebruiken, zoals derde partijen, verwerkers, et cetera, zich aan dienen te houden tijdens het gegevensgebruik. 
+
+Een gebruiksafspraak hoort als aanvullend kader bij de gegevensverwerking te worden geregistreerd zodra het in een convenant of dergelijke vorm is vastgelegd.
 
 Bron: JAGA Gegevensdelingsbeleid [[Gegevensdelingsbeleid]]
+
+Gerelateerd: [Aanvullend kader](#aanvullend-kader)
 
 Voorbeeld(en): Een mogelijke afspraak is bijvoorbeeld een [afspraak over bewaartermijnen](https://modellen.jenvgegevens.nl/gegevensdelingsbeleid/#afspraak-over-bewaartermijnen)
 
 ### Gebruiksbeperking
 
-> Een juridische, contractuele of beleidsmatige beperking op handelingen die met [informatieobject]()en mogen worden verricht nadat toegang is verkregen.
+> Een juridische, contractuele of beleidsmatige beperking op handelingen die met [informatieobject](#informatieobject)en mogen worden verricht nadat toegang is verkregen.
 
 Toelichting: Een gebruiksbeperking is geen formeel juridisch begrip, maar een verzamelnaam voor alle beperkingen aan wat men met de informatie mag doen nadat toegang is verkregen. Het kan zijn dat per partij een andere gebruiksbeperking geldt voor dezelfde informatie.
 
 Bron: kennisbank, juridisch kader, [[NationaalArchief]], Kerndepartement J&V [[KDJV]]
 
-Gerelateerd: [informatieobject](#informatieobject)
+Gerelateerd: [Informatieobject](#informatieobject)
 
 Voorbeeld(en): Voorbeelden van gebruiksbeperkingen zijn het niet zomaar toestaan van hergebruik van persoonsinformatie voor andere doeleinden, het niet zomaar mogen publiceren van informatie waarop auteursrecht rust, en het niet zomaar mogen publiceren van portretten van personen (portretrecht).
 
@@ -209,16 +367,6 @@ Gerelateerd: [Juridisch regime](#juridisch-regime)
 
 Voorbeeld(en): Een verbod op doorgave van informatie is onderdeel van het gebruiksregime.
 
-### Gegeven
-
-> Een vastgelegde uitspraak met een beoogde, menselijke, betekenis. Onder het begrip gegevens valt dus elke weergave, digitaal en niet-digitaal, van handelingen, feiten of informatie en elke compilatie van dergelijke handelingen, feiten of informatie, ook in de vorm van geluidsopnames of visuele of audiovisuele opnames.
-
-Toelichting: Gegevens zijn vastgelegde uitspraken met een beoogde, menselijke, betekenis. Ze zijn altijd uit te drukken in een menselijke taal, waarin begrippen voorkomen met een beoogde betekenis.
-
-Ook niet-digitale gegevens (zoals uitgeprinte documenten) worden als gegevens beschouwd. Dit is een ruimere formulering dan in de originele bron (Data Governance Act) wordt gehanteerd. Deze uitbreiding is gemaakt omdat de reikwijdte van het Afsprakenstelsel verder gaat dan alleen digitale gegevens. 'Gegevens' kunnen ook 'Persoonsgegevens' zijn.
-
-Bron: JAGA Gegevenskwaliteitsbeleid [[Gegevenskwaliteitsbeleid]]
-
 ### Gegevensbron
 
 > Elk systeem, applicatie, proces dat (of partij die) gegevens vastlegt of produceert.
@@ -241,7 +389,19 @@ Gerelateerd: [Gegevensbron](#gegevensbron), [Gegevensmiddel](#gegevensmiddel)
 
 > Iedere vorm van gegevensverwerking.
 
+Toelichting: Waar de AVG uitsluitend betrekking heeft op persoonsgegevens, omvat gegevensgebruik in deze context iedere vorm van verwerking van alle gegevens binnen de reikwijdte van dit beleid.
+
 Bron: JAGA Gegevensgebruiksbeleid [[Gegevensgebruiksbeleid]]
+
+Voorbeeld(en): Het inlezen van een overzicht van temperatuur per regio per dag, of andere statistieken, is ook een vorm van gegevensgebruik die binnen de reikwijdte valt van dit beleid.
+
+### Gegevensgebruiksbeleid
+
+> Richtinggevende aanwijzingen voor de integrale beheersing van het [gegevensgebruik](#gegevensgebruik) binnen het Ministerie van Justitie en Veiligheid, zowel qua inrichting als qua uitvoering.
+
+Bron: JAGA Gegevensgebruiksbeleid [[Gegevensgebruiksbeleid]]
+
+Gerelateerd: [Gegevensgebruik](#gegevensgebruik)
 
 ### Gegevenskwaliteit
 
@@ -311,49 +471,31 @@ Voorbeeld(en): Een veld “bedrag” met corresponderend attribuut Bedrag In Eur
 
 ### Gegevensverwerking
 
-> Een gegevensverwerking is een handeling, bewerking of een geheel van handelingen of bewerkingen met betrekking tot gegevens of een geheel van gegevens.
+> Een gegevensverwerking is een (handmatige of geautomatiseerde) handeling of bewerking, of een geheel van handelingen of bewerkingen, met betrekking tot gegevens of een geheel van gegevens.
+
+Toelichting: Elke aanraking van een gegeven, een set gegevens die bij elkaar horen, of een hele reeks gegevens zonder helder verband, kan worden gezien als een gegevensverwerking. 
+
+De uitzondering zijn de puur technische verwerkingen zoals een RAID-5 schijf of een NAS die in de hardware meerdere kopieën maakt van een set gegevens. Deze worden niet gezien als gegevensverwerking.
+
+*Een "verwerking (persoonsgegevens)" in de AVG is: een bewerking of een geheel van bewerkingen met betrekking tot persoonsgegevens of een geheel van persoonsgegevens, al dan niet uitgevoerd via geautomatiseerde procedés, zoals het verzamelen, vastleggen, ordenen, structureren, opslaan, bijwerken of wijzigen, opvragen, raadplegen, gebruiken, verstrekken door middel van doorzending, verspreiden of op andere wijze ter beschikking stellen, aligneren of combineren, afschermen, wissen of vernietigen van gegevens. 
+
+Deze definitie is vertaald naar een wat lichtere definitie die zich niet alleen beperkt tot persoonsgegevens.*
 
 Bron: JAGA Gegevensgebruiksbeleid [[Gegevensgebruiksbeleid]]
+
+Voorbeeld(en): Het verzamelen van NAW-gegevens over klanten. Het verzamelen van allerlei informatie uit allerlei bronnen over klanten (een geheel van gegevens). Het raadplegen van het Kadaster om informatie over een locatie te vinden. Het bijwerken van een afspraak in een agenda. Het doorsturen van een mailbericht.
+
+### Gegevensverwerking is intern of extern
+
+> Een [gegevensverwerking](#gegevensverwerking) kan [intern](#intern) of [extern](#extern) zijn.
+
+Bron: 
+
+Gerelateerd: [Gegevensverwerking](#gegevensverwerking), [Intern](#intern), [Extern](#extern)
 
 ### Gegevensverwerkingstype
 
 > Een aanduiding of typering van gegevensverwerkingen met gelijksoortige kenmerken.
-
-Bron: JAGA Gegevensgebruiksbeleid [[Gegevensgebruiksbeleid]]
-
-### Gegevensverwerkingstype: anonimiseren
-
-> Het onomkeerbaar bewerken van gegevens zodat deze niet langer herleidbaar zijn tot een persoon, entiteit of object.
-
-Bron: JAGA Gegevensgebruiksbeleid [[Gegevensgebruiksbeleid]]
-
-### Gegevensverwerkingstype: archiveren
-
-> Het overbrengen van gegevens van operationele naar niet-operationele opslag voor langdurige bewaring conform wettelijke of organisatorische bewaartermijnen, waarbij de gegevens niet langer actief worden gebruikt maar beschikbaar blijven voor juridische, historische of verantwoordingsdoeleinden.
-
-Bron: JAGA Gegevensgebruiksbeleid [[Gegevensgebruiksbeleid]]
-
-### Gegevensverwerkingstype: beschikbaar stellen
-
-> Het beschikbaar stellen van gegevens aan interne of externe gebruikers.
-
-Toelichting: Publiceren, toegangsverlening en verstrekken zijn gegevensverwerkingen die plaatsvinden tijden het beschikbaar stellen van gegevens
-
-Bron: JAGA Gegevensgebruiksbeleid [[Gegevensgebruiksbeleid]]
-
-### Gegevensverwerkingstype: bewerken
-
-> Het inhoudelijk en/of technisch wijzigen van bestaande gegevens.
-
-Toelichting: Gegevens muteren, transformeren, pseudonimiseren en anonimiseren zijn allemaal soorten gegevensbewerking.
-
-Bron: JAGA Gegevensgebruiksbeleid [[Gegevensgebruiksbeleid]]
-
-### Gegevensverwerkingstype: beëindigen
-
-> Het beëindigen van de beschikbaarheid of het operationele gebruik van gegevens.
-
-Toelichting: Gegevens archiveren, verwijderen of vernietigen zijn gegevensverwerkingen die plaatsvinden bij het beëindigen van het gegevensgebruik.
 
 Bron: JAGA Gegevensgebruiksbeleid [[Gegevensgebruiksbeleid]]
 
@@ -363,57 +505,39 @@ Bron: JAGA Gegevensgebruiksbeleid [[Gegevensgebruiksbeleid]]
 
 Bron: JAGA Gegevensgebruiksbeleid [[Gegevensgebruiksbeleid]]
 
-### Gegevensverwerkingstype: muteren
-
-> Het wijzigen van bestaande gegevens door aanpassing, correctie, actualisering of aanvulling, waarbij de identiteit en structuur van het gegeven behouden blijft.
-
-Bron: JAGA Gegevensgebruiksbeleid [[Gegevensgebruiksbeleid]]
-
 ### Gegevensverwerkingstype: ontvangen
 
-> Het ontvangen van gegevens van een andere organisatie of partij, zoals bedoeld in het gegevensdelingsbeleid van het JAGA.
+> Het in bezit krijgen van gegevens die door een ander worden verstrekt.
 
 Bron: JAGA Gegevensgebruiksbeleid [[Gegevensgebruiksbeleid]]
 
-### Gegevensverwerkingstype: pseudonimiseren
+### Gegevensverwerkingstype: overbrengen
 
-> Het zodanig bewerken van persoonsgegevens dat deze niet zonder aanvullende informatie aan een betrokkene kunnen worden gekoppeld.
+> Blijvend te bewaren gegevens overbrengen naar een archiefbewaarplaats conform selectielijst en wettelijke termijn.
 
-Bron: artikel 4, [[AVG]], JAGA Gegevensgebruiksbeleid [[Gegevensgebruiksbeleid]]
+Bron: JAGA Gegevensgebruiksbeleid [[Gegevensgebruiksbeleid]]
 
 ### Gegevensverwerkingstype: publiceren
 
-> Het openbaar en algemeen toegankelijk maken van gegevens aan een onbepaalde groep gebruikers, binnen of buiten de organisatie, zonder toegangsbeperkingen.
+> Gegevens algemeen toegankelijk maken voor een onbepaalde groep, zonder toegangsbeperkingen.
 
 Bron: JAGA Gegevensgebruiksbeleid [[Gegevensgebruiksbeleid]]
 
 ### Gegevensverwerkingstype: raadplegen
 
-> Het inzien van gegevens zonder deze te wijzigen door gebruikers binnen de eigen organisatie.
+> Het inzien van gegevens bij een andere partij, zonder overdracht of bezit door de eigen organisatie.
 
 Bron: JAGA Gegevensgebruiksbeleid [[Gegevensgebruiksbeleid]]
 
 ### Gegevensverwerkingstype: toegangsverlening
 
-> Het verlenen van toegang tot gegevens aan een beperkte groep gebruikers zonder overdracht van de gegevens zelf.
-
-Bron: JAGA Gegevensgebruiksbeleid [[Gegevensgebruiksbeleid]]
-
-### Gegevensverwerkingstype: transformeren
-
-> Het omzetten van gegevens naar een andere structuur of formaat, zonder inhoudelijke aanpassingen.
-
-Bron: JAGA Gegevensgebruiksbeleid [[Gegevensgebruiksbeleid]]
-
-### Gegevensverwerkingstype: verkrijgen
-
-> Het verzamelen of ontvangen van bestaande gegevens uit een bron buiten de eigen organisatie.
+> Toegang verlenen aan een beperkte groep gebruikers of geautomatiseerde toepassingen, zonder overdracht van de gegevens.
 
 Bron: JAGA Gegevensgebruiksbeleid [[Gegevensgebruiksbeleid]]
 
 ### Gegevensverwerkingstype: vernietigen
 
-> Het definitief en onomkeerbaar verwijderen of vernietigen van gegevens, inclusief alle kopieën en back-ups, zodanig dat herstel technisch onmogelijk is, conform wettelijke bewaartermijnen en organisatorische vernietigingsprotocollen.
+> Gegevens onherroepelijk en definitief vernietigen na het verstrijken van de bewaartermijn.
 
 Toelichting: Vernietiging heeft daarbij betrekking op alle relevante kopieën, afgeleiden en opslaglocaties voor zover daarop dezelfde bewaarplicht rust.
 
@@ -421,23 +545,13 @@ Bron: kennisbank, vernietigen, [[NationaalArchief]], NEN-ISO 15489-1:2016 [[NEN-
 
 ### Gegevensverwerkingstype: verstrekken
 
-> Het verstrekken van gegevens aan een specifieke externe partij zoals bedoeld in het gegevensdelingsbeleid van het JAGA.
+> Het versturen van gegevens naar een ander.
 
 Bron: JAGA Gegevensgebruiksbeleid [[Gegevensgebruiksbeleid]]
 
-### Gegevensverwerkingstype: verwijderen
-
-> Het verwijderen van gegevens uit operationele systemen waardoor deze niet langer direct toegankelijk zijn voor regulier gebruik, maar waarbij technisch herstel niet is uitgesloten.
-
-Toelichting: Verwijdering is meestal van toepassing op informatie waarvoor geen waardering in de selectielijst is vastgesteld en alleen een retentietermijn wordt aangehouden. Hierbij is het aan de houder om te bepalen wanneer het verwijderen praktisch is. Bij het Ministerie van Justitie en Veiligheid is het in principe niet wenselijk dat informatie voorkomt zonder waardering.
-
-*Deze definitie is deels afkomstig uit de BIO, die de invulling van de NEN-ISO/IEC 27001:2017 en de NEN-ISO/IEC 27002:2017 beschrijft.*
-
-Bron: kennisbank, vernietigen-in-de-bio-nen-iso-15489-en-moreq-2010, [[NationaalArchief]], JAGA Gegevensgebruiksbeleid [[Gegevensgebruiksbeleid]]
-
 ### Gegevensverwerkingstype: verzamelen
 
-> Het verzamelen van gegevens uit vrij toegankelijke bronnen.
+> Het vergaren en in bezit krijgen van gegevens uit vrij toegankelijke bronnen.
 
 Bron: JAGA Gegevensgebruiksbeleid [[Gegevensgebruiksbeleid]]
 
@@ -459,19 +573,43 @@ Bron: Kerndepartement J&V [[KDJV]]
 
 Gerelateerd: [Grondslag](#grondslag)
 
+### Informatieobject
+
+Alternatieve aanduiding: *Document*
+
+> Een informatieobject is een op zichzelf staand geheel van gegevens met een eigen identiteit.
+
+Toelichting: Waar gegevens productiemiddelen zijn die worden verwerkt, zijn informatieobjecten het (tussen)resultaat van deze verwerking. Met andere woorden: informatieobjecten ontstaan door de verwerking van gegevens, en bestaan uit gegevens. Voor zover deze gegevens gestructureerd zijn, betreffen dit gegevensobjecten. 
+
+Kenmerkend voor een informatieobject is dat dit kan worden gezien als eenheid voor het beheer (met name in het kader van duurzame toegankelijkheid) en gebruik, maar fysiek gezien mogelijk kan bestaan uit meerdere bestanden.
+
+Bron: JAGA Gegevenstyperingsbeleid [[Gegevenstyperingsbeleid]]
+
+Voorbeeld(en): Een document, een databaserecord, een boek, een poster of een film zijn allemaal informatieobjecten.
+
 ### Informatieobjectsoort
 
-> Een categorisering van gelijksoortige informatieobjecten.
+> Een categorisering van gelijksoortige [informatieobject](#informatieobject)en.
 
 Toelichting: In de oude ISO-standaard is dit een beperkte set soorten, maar in de moderne interpretatie is dit breder op te vatten als de typering van de output van een organisatorische activiteit.
 
 Bron: Kerndepartement J&V [[KDJV]]
 
+Gerelateerd: [Informatieobject](#informatieobject)
+
 Voorbeeld(en): Denk hierbij aan informatieobjecten zoals "notulen", "verslag", "besluit" of "bezwaarschrift", maar ook aan "muziek", "personeelsfilm", of "betalingsopdracht salarisbestand".
+
+### Intern
+
+> Met intern bedoelen we bij een [mogelijk interne of externe gegevensverwerking](#mogelijk-interne-of-externe-gegevensverwerking) dat de verwerking binnen de grenzen van dezelfde rechtspersoon blijft.
+
+Bron: 
+
+Gerelateerd: [Mogelijk interne of externe gegevensverwerking](#mogelijk-interne-of-externe-gegevensverwerking)
 
 ### Juridisch regime
 
-Alternatieve aanduiding: *Rechtsregime; Gebruiksregime*
+Alternatieve aanduiding: *Rechtsregime;Gebruiksregime;Wettelijk kader*
 
 > Het geheel aan juridische regelgeving van een bepaalde Staat die op een bepaalde kwestie van toepassing is. In dit beleid gaat het daarbij specifiek om de wet- en regelgeving die van toepassing is op een gegevensverwerking.
 
@@ -495,6 +633,28 @@ Bron: JAGA Gegevenstyperingsbeleid [[Gegevenstyperingsbeleid]]
 
 Gerelateerd: [beschouwingsdomein](#beschouwingsdomein), [intrinsieke betekenis](#intrinsieke-betekenis), [gegevenstypen](#gegevenstypen)
 
+### Mogelijk interne of externe gegevensverwerking
+
+> Een [gegevensverwerking](#gegevensverwerking) van het type Ontvangen, Verstrekken, Toegangsverlening of Publiceren kan [intern](#intern) of [extern](#extern) zijn.
+
+Toelichting: In dit verband betekent intern dat de betrokken partijen onderdeel zijn van dezelfde rechtspersoon, en extern dat één of meer partijen die betrokken zijn bij de organisatorische activiteit geen onderdeel zijn van dezelfde rechtspersoon.
+
+Bron: 
+
+Gerelateerd: [Extern](#extern), [Intern](#intern), [Gegevensverwerking](#gegevensverwerking)
+
+### Natuurlijk persoon
+
+Alternatieve aanduiding: *persoon*
+
+> Een natuurlijk persoon is een levend mens.
+
+Toelichting: Een persoon heeft een uniek identificerend nummer, en een naam.
+
+Bron: paragraaf 3.2, pagina 22, paragraaf 3.2, pagina 22, Model [[ModelDPIARijksdienst]] [[DPIA]]
+
+Voorbeeld(en): Tegenvoorbeeld: Informatie over overleden personen, rechtspersonen, dieren, zaken en objecten zijn in principe geen persoonsgegeven.
+
 ### Openbaarheidsregime
 
 > Het [juridisch regime](#juridisch-regime) wat de openbaarmaking van [overheidsinformatie](#overheidsinformatie) regelt.
@@ -511,7 +671,7 @@ Voorbeeld(en): De bekendste regimes zijn de Woo en de Archiefwet. Minder bekend 
 
 Alternatieve aanduiding: *Openbaarheidsbeperking*
 
-> Een beperking aan de openbaarheid van een [informatieobject]() op grond van een [beperkingsgrond](#beperkingsgrond).
+> Een beperking aan de openbaarheid van een [informatieobject](#informatieobject) op grond van een [beperkingsgrond](#beperkingsgrond).
 
 Toelichting: Er zijn meerdere wetten op grond waarvan informatie kan worden beperkt in openbaarheid, variërend van de Woo en Archiefwet tot de VIR-BI. Deze stellen specifieke eisen en geven specifieke opties aan de beperking zelf maar ook aan de vorm en lengte van die beperking.
 
@@ -526,17 +686,21 @@ De geldigheid van de beperking moet worden vastgelegd: wanneer deze start, eindi
 
 De herbeoordeling van de beperking moet worden geregistreerd: wanneer herziening moet plaatsvinden, door wie, en wat de uitkomst was van elke herziening. Er moet verder worden vastgelegd welke regimes van invloed zijn op geheimhouding en/of openbaarmaking. Alle wijzigingen op de beperking moeten verder worden bijgehouden: wie heeft wat gewijzigd aan de beperking op welk moment?
 
-Bron: kennisbank, openbaarheidsbeperkingen, [[NationaalArchief]]
+Bron: , Website Nationaal Archief [[NationaalArchief]], 
 
-Gerelateerd: [Beperkingsgrond](#beperkingsgrond), [informatieobject](#informatieobject)
+Gerelateerd: [Beperkingsgrond](#beperkingsgrond), [Informatieobject](#informatieobject)
 
 ### Organisatorische activiteit
 
-> Een organisatorische activiteit is een typering van een activiteit die een organisatie uitvoert of uit moet voeren.
+> Een organisatorische activiteit is een aanduiding voor activiteiten die een organisatie uitvoert of moet uitvoeren om een organisatorische doelstelling te behalen en die op basis van gemeenschappelijke eigenschappen als één type worden beschouwd.
 
-Toelichting: Het gaat hier om zaaktypen en bedrijfsprocestypen, dus niet om de instanties van elk zaaktype.
+Toelichting: Het gaat hier met name om zaaktypen en bedrijfsprocestypen (en hun onderverdelingen), dus niet om de instanties van elk zaaktype.
 
 Bron: JAGA Gegevenskwaliteitsbeleid [[Gegevenskwaliteitsbeleid]]
+
+Voorbeeld(en): Een aanvraag VOG is een organisatorische activiteit omdat Justis daarmee de wettelijke taak (en organisatorische doelstelling) vervult om een VOG te kunnen verstrekken op aanvraag en waar mogelijk.
+
+De aanvraag VOG is mogelijk gesplitst in meerdere deelprocestypen: het afhandelen van de binnenkomende aanvraag op papier of digitaal, het verwerken van de binnengekomen aanvraag en het doen van informatieinwinning, het nemen en terugmelden van een besluit en het afhandelen van het bezwaar en beroep.
 
 ### Organisatorische doelstelling
 
@@ -556,15 +720,35 @@ Voorbeeld(en): Voldoen aan de Archiefwet en AVG, terugdringen criminaliteit onde
 
 > Alle informatie die de overheid zelf maakt of van een ander ontvangt bij het uitvoeren van haar taken. Ongeacht bijvoorbeeld vorm, inhoud, status of vindplaats.
 
-Toelichting: Onder overheidsinformatie vallen ook gegevens en metagegevens. Informatie die niet met een wettelijke overheidstaak te maken heeft, valt niet onder overheidsinformatie. Zoals reclamemateriaal of mailings over een personeelsfeest. Overheidsinformatie kan bestaan uit zowel gestructureerde gegevens als ongestructureerde gegevens, zoals (handgeschreven) documenten of elektronische berichten of dossiers.
-
-Het gegevensgebruiksbeleid heeft (net als de overige wet- en regelgeving) uitsluitend betrekking op overheidsinformatie.
-
 Bron: Website Nationaal Archief [[NationaalArchief]]
+
+### Partij
+
+> Een partij is een rechtspersoon of een overheidsorgaan.
+
+Bron: 
+
+### Partij naam
+
+> Een partij naam identificeert een partij.
+
+Bron: 
+
+### Persoon in functie
+
+> Een persoon in functie is een [natuurlijk persoon](#natuurlijk-persoon) die een functie bekleedt.
+
+Toelichting: Een documentbeheerder of functionaris gegevensbescherming is een persoon in functie als we weten wie die functie bekleedt.
+
+Bron: 
+
+Gerelateerd: [Natuurlijk persoon](#natuurlijk-persoon)
 
 ### Procesclassificatie
 
-> Een aanduiding die aangeeft welke activiteiten kritiek zijn voor het functioneren van de organisatie en in welke mate. Het geeft het strategisch belang en de impact voor de organisatie en betrokkenen aan van het geclassificeerde proces.
+Alternatieve aanduiding: *Continuïteitsbelang*
+
+> Een aanduiding die aangeeft welke activiteiten kritiek zijn voor het functioneren van de organisatie en in welke mate. Het geeft het continuiteitsbelang en de impact voor de organisatie en betrokkenen aan van het geclassificeerde proces.
 
 Toelichting: Bij de procesclassificatie worden de volgende categorieën onderscheiden voor het belang van de continuïteit van de organisatie, het continuïteitsbelang:
 
@@ -585,13 +769,13 @@ Bron: Kerndepartement J&V [[KDJV]]
 
 ### Selectielijst
 
-> Een lijst van [informatieobjectsoort](#informatieobjectsoort)en die in [organisatorische activiteit](#organisatorische-activiteit)en ontstaan en die voor blijvende bewaring dan wel voor vernietiging in aanmerking komen. De selectielijst wordt voorafgegaan door een verantwoording. Daarin staan de termijnen na het verstrijken waarvan de vernietiging wel of niet mag plaatsvinden. Gezamenlijk bepaalt dit de [waardering](#waardering) van de [informatieobject]()en van die [informatieobjectsoort](#informatieobjectsoort).
+> Een lijst van [informatieobjectsoort](#informatieobjectsoort)en die in [organisatorische activiteit](#organisatorische-activiteit)en ontstaan en die voor blijvende bewaring dan wel voor vernietiging in aanmerking komen. De selectielijst wordt voorafgegaan door een verantwoording. Daarin staan de termijnen na het verstrijken waarvan de vernietiging wel of niet mag plaatsvinden. Gezamenlijk bepaalt dit de [waardering](#waardering) van de [informatieobject](#informatieobject)en van die [informatieobjectsoort](#informatieobjectsoort).
 
 Toelichting: Met selectielijsten maakt een overheidsorganisatie bekend hoe en wanneer ze informatie selecteert voor vernietiging. Dit heeft twee doelen. Ten eerste maakt het voor belanghebbenden duidelijk hoe lang informatie bewaard wordt. Daarom zijn selectielijsten officiële publicaties. Ten tweede is een selectielijst een praktisch instrument waarmee bepaald wordt of en wanneer een informatieobject vernietigd moet worden.
 
 Bron: kennisbank, selectielijst, [[NationaalArchief]]
 
-Gerelateerd: [informatieobject](#informatieobject), [Waardering](#waardering), [Organisatorische activiteit](#organisatorische-activiteit), [Informatieobjectsoort](#informatieobjectsoort)
+Gerelateerd: [Informatieobject](#informatieobject), [Waardering](#waardering), [Organisatorische activiteit](#organisatorische-activiteit), [Informatieobjectsoort](#informatieobjectsoort)
 
 ### Technisch gegevensmodel
 
@@ -625,7 +809,8 @@ Bron: JAGA Gegevenstyperingsbeleid [[Gegevenstyperingsbeleid]]
 
 ### Waardering
 
-Alternatieve aanduiding: *Bewaartermijn; Vernietigingstermijn*
+Alternatieve aanduiding: *Bewaartermijn
+Vernietigingstermijn*
 
 > Een toekenning van een bewaringssoort (tijdelijk of blijvend) en een termijn waarop dan eventueel wordt vernietigd, aan een informatieobjectsoort die ontstaat in een [organisatorische activiteit](#organisatorische-activiteit). Alle informatieobjecten en bijbehorende gegevenssets die voldoen aan die informatieobjectsoort vallen onder deze waardering.
 
