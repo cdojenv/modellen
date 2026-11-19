@@ -1,0 +1,55 @@
+/*
+ * De W3C dark.css wordt door de ReSpec-theme-kiezer geladen. In sommige
+ * browsers blijft diens donkere body-achtergrond echter actief terwijl de
+ * lezer expliciet "licht" heeft gekozen. Deze regel herstelt die keuze,
+ * zonder de donkere of automatische stand te beïnvloeden.
+ */
+body:has(input[name="color-scheme"][value="light"]:checked) {
+  background-color: #fff !important;
+  color: #000 !important;
+}
+
+body:has(input[name="color-scheme"][value="light"]:checked) #toc,
+body:has(input[name="color-scheme"][value="light"]:checked) #toc-nav a {
+  background-color: #fff !important;
+  color: #000 !important;
+}
+
+body:has(input[name="color-scheme"][value="light"]:checked) #toc {
+  border-right: 1px solid #d0d0d0;
+}
+
+body:has(input[name="color-scheme"][value="light"]:checked) #toc a {
+  color: #184f9c !important;
+}
+
+/*
+ * Het W3C-fixupscript kan dark.css al hebben geactiveerd voordat het de
+ * systeemvoorkeur verwerkt. Herstel bij de automatische stand daarom de
+ * lichte kleuren als de browser een lichte voorkeur rapporteert.
+ */
+@media (prefers-color-scheme: light) {
+  body:has(input[name="color-scheme"][value="auto"]:checked) {
+    background-color: #fff !important;
+    color: #000 !important;
+  }
+
+  body:has(input[name="color-scheme"][value="auto"]:checked) #toc,
+  body:has(input[name="color-scheme"][value="auto"]:checked) #toc-nav a {
+    background-color: #fff !important;
+    color: #000 !important;
+  }
+
+  body:has(input[name="color-scheme"][value="auto"]:checked) #toc {
+    border-right: 1px solid #d0d0d0;
+  }
+
+  body:has(input[name="color-scheme"][value="auto"]:checked) #toc a {
+    color: #184f9c !important;
+  }
+}
+
+/* De systeemvoorkeur wordt afgedwongen; een zichtbare kiezer is daarom overbodig. */
+#toc-theme-toggle {
+  display: none !important;
+}
