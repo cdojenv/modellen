@@ -2,6 +2,12 @@ var localBiblio = {
   "Archimate4": {
     title: "Archimate 4 Specification: The Open Group Standard",
   },
+  "BWB-standaard": {
+    title: "Overzicht BWB standaard",
+  },
+  "BegrippenXL-orgonderdeel": {
+    title: "Organisatieonderdeel in BegrippenXL",
+  },
   "CORA-werkproces": {
     title: "CORA/VERA Online, begrip Werkproces",
   },
@@ -37,6 +43,9 @@ var localBiblio = {
   },
   "JAGABegrippen": {
     title: "Zelf aan de slag",
+  },
+  "JuridischWoordenboek": {
+    title: "Juridisch Woordenboek",
   },
   "KDJV": {
     title: "Kerndepartement J&V",

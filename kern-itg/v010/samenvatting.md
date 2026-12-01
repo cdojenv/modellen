@@ -1,14 +1,9 @@
-Dit document beschrijft de gegevenstypering van het algoritmegebruiksbeleid. Deze gegevenstypering bestaat uit de volgende onderdelen:
+Dit document beschrijft de gegevenstypering van het integraal toepassingsprofiel gegevensboekhouden. Deze gegevenstypering bestaat uit de volgende onderdelen:
 
-1. Een [introductie](#Intro) die in verhalende vorm de relatie tussen de begrippen in het algoritmegebruiksbeleid uitlegt.
-1. De definities van de [relevante begrippen](#begrippen) voor het [algoritmegebruiksbeleid](#algoritmegebruiksbeleid) en hun onderlinge relaties;
-1. De conceptuele informatiemodellen van het [algoritmegebruiksbeleid](#cim-algoritmegebruiksbeleid) (CIM). Dit model beschrijft de informatiebehoefte in termen van de relevante objecten en hun eigenschappen;
-1. Het logische gegevensmodel (LGM) van het [algoritmegebruiksbeleid](#algoritmegebruiksbeleid-0) dat beschrijft welke gegevens bijgehouden dienen te worden (en op welke wijze) als men een administratie (boekhouding) rond de afspraken in het algoritmegebruiksbeleid zou willen bijhouden.
-
-De modellen zijn gebaseerd op de volgende documenten:
-
-* De beschrijving van het [algoritmegebruiksbeleid].
-
+1. Een [introductie](#Intro) die in verhalende vorm de relatie tussen de begrippen uitlegt.
+1. De definities van de [relevante begrippen](#begrippen) voor het integraal toepassingprofiel gegegevensboekhouden en hun onderlinge relaties;
+1. De conceptuele informatiemodellen van het [integraal toepassingsprofiel gegevensboekhouden](#cim-integraal-toepassingsprofiel-gegevensboekhouden) (CIM). Dit model beschrijft de informatiebehoefte in termen van de relevante objecten en hun eigenschappen;
+1. Het logische gegevensmodel (LGM) van het [integraal toepassingsprofiel gegevensboekhouden](#logische-gegevensmodellen) dat beschrijft welke gegevens bijgehouden dienen te worden (en op welke wijze) als men een administratie (boekhouding) rond de afspraken in het algoritmegebruiksbeleid zou willen bijhouden.
 
 **Versionering in dit document**
 

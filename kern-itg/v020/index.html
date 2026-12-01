@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="nl">
+  <head>
+    <meta charset="utf-8" />
+    <meta viewport="width=device-width, initial-scale=1" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Informatiemodel voor het Integraal Toepassingsprofiel Gegevensboekhouden" />
+    <title>Informatiemodel voor het Integraal Toepassingsprofiel Gegevensboekhouden</title>
+    <link rel="stylesheet" href="respec-theme.css" />
+    <script src="localbiblio.js" class="remove"></script>
+    <script src="postprocess.js" class="remove"></script>
+    <script class="remove">
+      // Gebruik altijd de systeemvoorkeur; een eerder opgeslagen keuze telt niet mee.
+      localStorage.setItem("tr-theme", "auto");
+    </script>
+    <script class="remove">
+      // All config options at https://respec.org/docs/
+      var respecConfig = {
+        maxAge: 60000,  /* 1 minute of caching */
+        localBiblio: localBiblio,
+        specStatus: "base",
+        overrideStatus: true,
+        shortName: "Integraal Toepassingsprofiel Gegevensboekhouden",
+        subtitle: "concept versie 0.2.0",
+        publishDate: "2026-11-30",
+        latestVersion: "https://modellen.jenvgegevens.nl/Integraal_Toepassingsprofiel_Gegevensboekhouden/",
+        thisVersion: "https://modellen.jenvgegevens.nl/Integraal_Toepassingsprofiel_Gegevensboekhouden/v020",
+        previousPublishDate: "2026-11-30",
+        previousMaturity: "LC",
+        prevRecURI: "https://modellen.jenvgegevens.nl/Integraal_Toepassingsprofiel_Gegevensboekhouden/v010",
+        licenses: {
+          cc0: {
+            name: "Creative Commons 0 Public Domain Dedication",
+            short: "CC0",
+            url: "https://creativecommons.org/publicdomain/zero/1.0/",
+            image: "https://tools.geostandaarden.nl/respec/style/logos/CC-Licentie.svg"
+          },
+          "cc-by": {
+            "name": "Creative Commons Attribution 4.0 International Public License",
+            "short": "CC-BY",
+            "url": "https://creativecommons.org/licenses/by/4.0/legalcode",
+            "image": "https://tools.geostandaarden.nl/respec/style/logos/cc-by.svg"
+          },
+          "cc-by-nd": {
+            "name": "Creative Commons Naamsvermelding-GeenAfgeleideWerken 4.0 Internationaal",
+            "short": "CC-BY-ND",
+            "url": "https://creativecommons.org/licenses/by-nd/4.0/legalcode.nl",
+            "image": "https://tools.geostandaarden.nl/respec/style/logos/cc-by-nd.svg"
+          }
+        },        
+        authors: [
+          { 
+            name: "CDO Office Ministerie van Justitie en Veiligheid",
+            company: "Ministerie van Justitie en Veiligheid",
+            companyURL: "https://minjenv.nl" },
+          { 
+            name: "Belastingdienst", 
+            company: "Belastingdienst",
+            companyURL: "https://www.belastingdienst.nl" }
+        ],
+        editors: [
+          {
+            name:       "W.A. van Aerle",
+            company:    "Ministerie van Justitie en Veiligheid",
+            companyURL: "https://minjenv.nl"
+          },
+          {
+            name:       "H.E. de Boer",
+            company:    "Belastingdienst",
+            companyURL: "https://belastingdienst.nl"
+          },
+          {
+            name:       "M. Brattinga",
+            company:    "Ministerie van Justitie en Veiligheid",
+            companyURL: "https://minjenv.nl"
+          },
+          {
+            name:       "G.J. Hagenbeek",
+            company:    "Belastingdienst",
+            companyURL: "https://belastingdienst.nl"
+          },          
+          {
+            name:       "R. Kunenborg",
+            company:    "Ministerie van Justitie en Veiligheid",
+            companyURL: "https://minjenv.nl"
+          },
+          {
+            name:       "O. Wendrich",
+            company:    "Ministerie van Justitie en Veiligheid",
+            companyURL: "https://minjenv.nl"
+          }          
+        ],
+        lint: false,
+        // Geen codeblokken in deze publicatie: voorkom de ongebruikte highlight-worker.
+        noHighlightCSS: true,
+        // Dit is geen W3C-publicatie; laat daarom het standaard W3C-logo weg.
+        logos: [],
+        postProcess: [markupDefTables],
+      };
+    </script>
+    <script src="vendor/respec/respec-w3c.js" class="remove" defer></script>
+    <script defer>
+      // Override the "Latest Recommendation" text in dt element
+      // This is a workaround for the fact that the l10n key is not applied to this document but only works inside the W3C Respec context.
+      // Also, we can't use any of the other actual Respec features here, so we have to do it manually.
+      (function overrideRecommendationLabel() {
+        function doReplace() {
+          document.querySelectorAll("dt").forEach(dt => {
+            const txt = dt.textContent.trim();
+            if (txt === "Latest Recommendation:") {
+              dt.textContent = "Vorige versie:";
+              console.log("✔️ Overrode Latest Recommendation");
+            }
+          });
+        }
+        // If the page is already fully loaded, run immediately
+        if (document.readyState === "complete") {
+          doReplace();
+        } else {
+          // Otherwise wait for load
+          window.addEventListener("load", doReplace);
+        }
+        // Also try to run after 500ms, in case the page is not fully loaded yet (needed to catch a simple refresh)
+        setTimeout(doReplace, 500);
+
+        // Please note: do not rely on the document.respec.ready (https://github.com/speced/respec/wiki/document.respec) to fire, it doesn't work.
+      })();
+    </script>
+  </head>
+  <body>
+    <p class="copyright" />
+    <section id="abstract" data-format="markdown" data-include-format="text" data-include="samenvatting.md"></section>
+    <section data-include-format="markdown" data-include="introductie.md"></section>
+    <section data-include-format="markdown" data-include="begrippenkader-Integraal_Toepassingsprofiel_Gegevensboekhouden.md"></section>
+    <section data-include-format="markdown" data-include="Integraal_Toepassingsprofiel_Gegevensboekhouden-mim.md"></section>
+    <section data-include-format="markdown" data-include="logische-modellen.md"></section>
+
+    <section id="changes" data-include-format="markdown" data-include="changes.md" class="appendix"></section>
+    <section id="tof" class="appendix"></section>
+  </body>
+</html>

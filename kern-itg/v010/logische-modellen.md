@@ -1,9 +1,17 @@
 # Logische gegevensmodellen
 
-## algoritmegebruiksbeleid
+## Integraal Toepassingsprofiel Gegevensboekhouden
 
-Het logische model van de gegevens die nodig zijn om de afspraken in het algoritmegebruiksbeleid te administreren wordt hieronder getoond.
+De gegevensmodellen van de gegevens in het Integraal Toepassingsprofiel Gegevensboekhouden worden hieronder getoond.
 
-![LGM Integraal Toepassingsprofiel Gegevensboekhouden](logische-modellen/Integraal_Toepassingsprofiel_Gegevensboekhouden.svg "Logisch gegevensmodel Integraal Toepassingsprofiel Gegevensboekhouden")
+![MIM Integraal Toepassingsprofiel Gegevensboekhouden](logische-modellen/ITG-mim.svg "MIM Diagram Integraal Toepassingsprofiel Gegevensboekhouden")
 
-<a href="./logische-modellen/Integraal_Toepassingsprofiel_Gegevensboekhouden.svg" target="_blank">Vergrote versie op nieuw tabblad</a>
+<a href="./logische-modellen/ITG-mim.svg" target="_blank">Vergrote versie op nieuw tabblad</a>
+
+![ERD Integraal Toepassingsprofiel Gegevensboekhouden](logische-modellen/ITG-erd.svg "Entity-Relationship Diagram Integraal Toepassingsprofiel Gegevensboekhouden")
+
+<a href="./logische-modellen/ITG-erd.svg" target="_blank">Vergrote versie op nieuw tabblad</a>
+
+![FBM Integraal Toepassingsprofiel Gegevensboekhouden](logische-modellen/ITG-fbm.svg "Feitgebaseerd gegevensmodel Integraal Toepassingsprofiel Gegevensboekhouden")
+
+<a href="./logische-modellen/ITG-fbm.svg" target="_blank">Vergrote versie op nieuw tabblad</a>
