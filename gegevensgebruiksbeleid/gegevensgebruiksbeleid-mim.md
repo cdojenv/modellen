@@ -4,7 +4,6 @@
 
 - [Aanvullend kader](#TAanvullend-kader)
 - [Actor](#TActor)
-- [Afspraak](#TAfspraak)
 - [Bedrijfsfunctie](#TBedrijfsfunctie)
 - [Begrip](#TBegrip)
 - [Begrippenkader](#TBegrippenkader)
@@ -33,7 +32,6 @@
 - [Deelprocestype](#TDeelprocestype)
 - [Functie in organisatorische eenheid van partij](#TFunctie-in-organisatorische-eenheid-van-partij)
 - [Functionaris](#TFunctionaris)
-- [Gebruiksafspraak](#TGebruiksafspraak)
 - [Gebruiksbeperking](#TGebruiksbeperking)
 - [Gebruiksbeperkingssoort](#TGebruiksbeperkingssoort)
 - [Gegeven](#TGegeven)
@@ -81,9 +79,11 @@
 - [Persoon](#TPersoon)
 - [Pre-scan DPIA](#TPre-scan-DPIA)
 - [Processtaptype](#TProcesstaptype)
+- [Regel](#TRegel)
 - [Selectielijst](#TSelectielijst)
 - [Selectielijst omvat Informatieobjectsoort In Organisatorische Activiteit](#TSelectielijst-omvat-Informatieobjectsoort-In-Organisatorische-Activiteit)
 - [Technisch Gegevensmodel](#TTechnisch-Gegevensmodel)
+- [Uitvoeringsregel](#TUitvoeringsregel)
 - [Wet- en Regelgeving](#TWet-en-Regelgeving)
 
 ## Aanvullend kader {#TAanvullend-kader}
@@ -121,28 +121,6 @@
 |-|-|
 |Supertype|[Gegevensverwerking](#TGegevensverwerking)|
 |Relatie met|[organisatorische activiteit  [Organisatorische activiteit]  wordt afgesloten door Afsluitende gegevensverwerking  [Afsluitende gegevensverwerking]](#TOrganisatorische-activiteit-wordt-afgesloten-door-Afsluitende-gegevensverwerking)|
-
-## Afspraak {#TAfspraak}
-
-|{: .def}||
-|-|-|
-|Kenmerken|[Afspraak Beschrijving](#TAfspraak-Beschrijving), [afspraaknaam](#TAfspraak-afspraaknaam)|
-|Relatie met|[Gebruiksafspraak in relatie met Afspraak](#TGebruiksafspraak-Afspraak)|
-
-### Afspraak Beschrijving {#TAfspraak-Beschrijving}
-
-|{: .def}||
-|-|-|
-|Toelichting|[Afspraak](#TAfspraak)  is:  [afspraakbeschrijving](#Tafspraakbeschrijving)|
-|Eigenschap van|[Afspraak](#TAfspraak)|
-|Type|[afspraakbeschrijving](#Tafspraakbeschrijving)|
-
-### afspraaknaam {#TAfspraak-afspraaknaam}
-
-|{: .def}||
-|-|-|
-|Eigenschap van|[Afspraak](#TAfspraak)|
-|Type|CharacterString|
 
 ## Bedrijfsfunctie {#TBedrijfsfunctie}
 
@@ -257,7 +235,7 @@
 |Toelichting|de beperking  [Besluit Beperking Openbaarheid (BBO)](#TBesluit_Beperking_Openbaarheid__BBO_)  is afkomstig van een  [beperkingsherkomstnaam](#Tbeperkingsherkomstnaam)|
 |Eigenschap van|[Besluit Beperking Openbaarheid (BBO)](#TBesluit-Beperking-Openbaarheid-BBO)|
 |Type|[beperkingsherkomstnaam](#Tbeperkingsherkomstnaam)|
-|Mogelijke waarden|een rechterlijk bevel; opgelegde geheimhouding; contractuele vertrouwelijkheid; wettelijke beperking; classificatie/rubricering; derde-belanghebbende|
+|Mogelijke waarden|classificatie/rubricering; een rechterlijk bevel; derde-belanghebbende; opgelegde geheimhouding; contractuele vertrouwelijkheid; wettelijke beperking|
 
 ### Beperkingsomvang {#TBeperkingsomvang}
 
@@ -266,7 +244,7 @@
 |Toelichting|[Besluit Beperking Openbaarheid (BBO)](#TBesluit_Beperking_Openbaarheid__BBO_) . De informatie is  [beperkingsomvangbeschrijving](#Tbeperkingsomvangbeschrijving)|
 |Eigenschap van|[Besluit Beperking Openbaarheid (BBO)](#TBesluit-Beperking-Openbaarheid-BBO)|
 |Type|[beperkingsomvangbeschrijving](#Tbeperkingsomvangbeschrijving)|
-|Mogelijke waarden|embargo; tijdelijke beperking; alleen intern; volledig niet openbaar; alleen voor specifieke rollen; geanonimiseerd; gedeeltelijk openbaar|
+|Mogelijke waarden|geanonimiseerd; alleen voor specifieke rollen; tijdelijke beperking; gedeeltelijk openbaar; volledig niet openbaar; alleen intern; embargo|
 
 ### openbaarmakingsbesluitnummer {#TBesluit-Beperking-Openbaarheid-BBO-openbaarmakingsbesluitnummer}
 
@@ -282,7 +260,7 @@
 |Toelichting|[Besluit Beperking Openbaarheid (BBO)](#TBesluit_Beperking_Openbaarheid__BBO_) heeft status  [beperkingsstatusnaam](#Tbeperkingsstatusnaam)|
 |Eigenschap van|[Besluit Beperking Openbaarheid (BBO)](#TBesluit-Beperking-Openbaarheid-BBO)|
 |Type|[beperkingsstatusnaam](#Tbeperkingsstatusnaam)|
-|Mogelijke waarden|in beroep; in bezwaar; definitief; concept; vervallen; herzien; vernietigd|
+|Mogelijke waarden|definitief; in bezwaar; in beroep; vernietigd; vervallen; concept; herzien|
 
 ### Beperkingsgrondmotivatie {#TBeperkingsgrondmotivatie}
 
@@ -321,7 +299,7 @@
 |Toelichting|[Categorie betrokkenen](#TCategorie_betrokkenen)  zijn  [kwetsbaarheid](#Tkwetsbaarheid)|
 |Eigenschap van|[Categorie betrokkenen](#TCategorie-betrokkenen)|
 |Type|[kwetsbaarheid](#Tkwetsbaarheid)|
-|Mogelijke waarden|niet kwetsbaar; kwetsbaar|
+|Mogelijke waarden|kwetsbaar; niet kwetsbaar|
 
 ## Classificatie {#TClassificatie}
 
@@ -357,7 +335,7 @@
 |Toelichting|[Classificatie AKI-gegevens](#TClassificatie_AKI-gegevens)  heeft waarde  [classificatie_akigegevens_waarde](#Tclassificatie_akigegevens_waarde)|
 |Eigenschap van|[Classificatie AKI-gegevens](#TClassificatie-AKI-gegevens)|
 |Type|[classificatie_akigegevens_waarde](#Tclassificatie-akigegevens-waarde)|
-|Mogelijke waarden|ja, onaanvaardbaar risico; bevat geen AKI-gegevens; ja, minimaal of geen risico; ja, specifiek risico; ja, hoog risico|
+|Mogelijke waarden|ja, onaanvaardbaar risico; bevat geen AKI-gegevens; ja, specifiek risico; ja, hoog risico; ja, minimaal of geen risico|
 
 ## Classificatie BIV Beschikbaarheid {#TClassificatie-BIV-Beschikbaarheid}
 
@@ -391,7 +369,7 @@
 |Toelichting|[Classificatie BIV Integriteit](#TClassificatie_BIV_Integriteit)  heeft waarde  [classificatie_biv_integriteit_waarde](#Tclassificatie_biv_integriteit_waarde)|
 |Eigenschap van|[Classificatie BIV Integriteit](#TClassificatie-BIV-Integriteit)|
 |Type|[classificatie_biv_integriteit_waarde](#Tclassificatie-biv-integriteit-waarde)|
-|Mogelijke waarden|laag-1; hoog-3; midden-2|
+|Mogelijke waarden|midden-2; hoog-3; laag-1|
 
 ## Classificatie BIV Vertrouwelijkheid {#TClassificatie-BIV-Vertrouwelijkheid}
 
@@ -408,7 +386,7 @@
 |Toelichting|[Classificatie BIV Vertrouwelijkheid](#TClassificatie_BIV_Vertrouwelijkheid)  heeft waarde  [classificatie_biv_vertrouwelijkheid_waarde](#Tclassificatie_biv_vertrouwelijkheid_waarde)|
 |Eigenschap van|[Classificatie BIV Vertrouwelijkheid](#TClassificatie-BIV-Vertrouwelijkheid)|
 |Type|[classificatie_biv_vertrouwelijkheid_waarde](#Tclassificatie-biv-vertrouwelijkheid-waarde)|
-|Mogelijke waarden|hoog-3; laag-1; midden-2|
+|Mogelijke waarden|midden-2; hoog-3; laag-1|
 
 ## Classificatie Basisbeveiligingsniveau (BBN) {#TClassificatie-Basisbeveiligingsniveau-BBN}
 
@@ -425,7 +403,7 @@
 |Toelichting|[Classificatie Basisbeveiligingsniveau (BBN)](#TClassificatie_Basisbeveiligingsniveau__BBN_)  heeft waarde  [classificatie_bbn_waarde](#Tclassificatie_bbn_waarde)|
 |Eigenschap van|[Classificatie Basisbeveiligingsniveau (BBN)](#TClassificatie-Basisbeveiligingsniveau-BBN)|
 |Type|[classificatie_bbn_waarde](#Tclassificatie-bbn-waarde)|
-|Mogelijke waarden|BBN1; BBN2; BBN3|
+|Mogelijke waarden|BBN1; BBN3; BBN2|
 
 ## Classificatie Continuïteitsbelang {#TClassificatie-Continu-teitsbelang}
 
@@ -475,7 +453,7 @@
 |Toelichting|[Classificatie Justitiële Gegevens](#TClassificatie_Justiti_le_Gegevens)  heeft categorie betrokkenen  [categorie_betrokkenen_justitiegegevens](#Tcategorie_betrokkenen_justitiegegevens)|
 |Eigenschap van|[Classificatie Justitiële Gegevens](#TClassificatie-Justiti-le-Gegevens)|
 |Type|[categorie_betrokkenen_justitiegegevens](#Tcategorie-betrokkenen-justitiegegevens)|
-|Mogelijke waarden|veroordeelde personen; vrijgesproken personen; van rechtsvervolging ontslagen personen|
+|Mogelijke waarden|van rechtsvervolging ontslagen personen; veroordeelde personen; vrijgesproken personen|
 
 ### Classificatie Justitiële Gegevens waarde {#TClassificatie-Justiti-le-Gegevens-waarde}
 
@@ -484,7 +462,7 @@
 |Toelichting|[Classificatie Justitiële Gegevens](#TClassificatie_Justiti_le_Gegevens)  [classificatie_justitiegegevens_waarde](#Tclassificatie_justitiegegevens_waarde)|
 |Eigenschap van|[Classificatie Justitiële Gegevens](#TClassificatie-Justiti-le-Gegevens)|
 |Type|[classificatie_justitiegegevens_waarde](#Tclassificatie-justitiegegevens-waarde)|
-|Mogelijke waarden|bevat geen justitiële gegevens; bevat justitiële gegevens|
+|Mogelijke waarden|bevat justitiële gegevens; bevat geen justitiële gegevens|
 
 ## Classificatie Persoonsgegevens {#TClassificatie-Persoonsgegevens}
 
@@ -518,7 +496,7 @@
 |Toelichting|[Classificatie Politiegegevens](#TClassificatie_Politiegegevens)  heeft categorie betrokkenen  [categorie_betrokkenen_strafvorderlijkegegevens](#Tcategorie_betrokkenen_strafvorderlijkegegevens)|
 |Eigenschap van|[Classificatie Politiegegevens](#TClassificatie-Politiegegevens)|
 |Type|[categorie_betrokkenen_strafvorderlijkegegevens](#Tcategorie-betrokkenen-strafvorderlijkegegevens)|
-|Mogelijke waarden|veroordeelde daders; getuigen, informanten of contacten verdachten/daders; verdachte personen; mogelijke of huidige slachtoffers|
+|Mogelijke waarden|verdachte personen; mogelijke of huidige slachtoffers; veroordeelde daders; getuigen, informanten of contacten verdachten/daders|
 
 ### Classificatie Politiegegevens Waarde {#TClassificatie-Politiegegevens-Waarde}
 
@@ -544,7 +522,7 @@
 |Toelichting|[Classificatie Rubriceringsniveau](#TClassificatie_Rubriceringsniveau)  heeft waarde  [classificatie_rubriceringsniveau_waarde](#Tclassificatie_rubriceringsniveau_waarde)|
 |Eigenschap van|[Classificatie Rubriceringsniveau](#TClassificatie-Rubriceringsniveau)|
 |Type|[classificatie_rubriceringsniveau_waarde](#Tclassificatie-rubriceringsniveau-waarde)|
-|Mogelijke waarden|departementaal VERTROUWELIJK; ongerubriceerd; staatsgeheim ZEER GEHEIM; staatsgeheim CONFIDENTIEEL; staatsgeheim GEHEIM|
+|Mogelijke waarden|staatsgeheim GEHEIM; ongerubriceerd; staatsgeheim CONFIDENTIEEL; departementaal VERTROUWELIJK; staatsgeheim ZEER GEHEIM|
 
 ## Classificatie Strafvorderlijke Gegevens {#TClassificatie-Strafvorderlijke-Gegevens}
 
@@ -561,7 +539,7 @@
 |Toelichting|[Classificatie Strafvorderlijke Gegevens](#TClassificatie_Strafvorderlijke_Gegevens)  heeft categorie betrokkenen  [categorie_betrokkenen_strafvorderlijkegegevens](#Tcategorie_betrokkenen_strafvorderlijkegegevens)|
 |Eigenschap van|[Classificatie Strafvorderlijke Gegevens](#TClassificatie-Strafvorderlijke-Gegevens)|
 |Type|[categorie_betrokkenen_strafvorderlijkegegevens](#Tcategorie-betrokkenen-strafvorderlijkegegevens)|
-|Mogelijke waarden|veroordeelde daders; getuigen, informanten of contacten verdachten/daders; verdachte personen; mogelijke of huidige slachtoffers|
+|Mogelijke waarden|verdachte personen; mogelijke of huidige slachtoffers; veroordeelde daders; getuigen, informanten of contacten verdachten/daders|
 
 ### Classificatie Strafvorderlijke Gegevens waarde {#TClassificatie-Strafvorderlijke-Gegevens-waarde}
 
@@ -587,7 +565,7 @@
 |Toelichting|[Classificatie Tenuitvoerleggingsgegevens](#TClassificatie_Tenuitvoerleggingsgegevens)  [classificatie_tenuitvoerleggingsgegevens_waarde](#Tclassificatie_tenuitvoerleggingsgegevens_waarde)|
 |Eigenschap van|[Classificatie Tenuitvoerleggingsgegevens](#TClassificatie-Tenuitvoerleggingsgegevens)|
 |Type|[classificatie_tenuitvoerleggingsgegevens_waarde](#Tclassificatie-tenuitvoerleggingsgegevens-waarde)|
-|Mogelijke waarden|bevat tenuitvoerleggingsgegevens; bevat geen tenuitvoerleggingsgegevens|
+|Mogelijke waarden|bevat geen tenuitvoerleggingsgegevens; bevat tenuitvoerleggingsgegevens|
 
 ## Classificatie Type Bijzondere Persoonsgegevens {#TClassificatie-Type-Bijzondere-Persoonsgegevens}
 
@@ -604,7 +582,7 @@
 |Toelichting|[Classificatie Type Bijzondere Persoonsgegevens](#TClassificatie_Type_Bijzondere_Persoonsgegevens)  bevat  [classificatie_type_bpg_waarde](#Tclassificatie_type_bpg_waarde)|
 |Eigenschap van|[Classificatie Type Bijzondere Persoonsgegevens](#TClassificatie-Type-Bijzondere-Persoonsgegevens)|
 |Type|[classificatie_type_bpg_waarde](#Tclassificatie-type-bpg-waarde)|
-|Mogelijke waarden|genetische gegevens; biometrische gegevens met het oog op de unieke identificatie van een persoon; gegevens over iemands seksueel gedrag of seksuele gerichtheid; gegevens over religieuze of levensbeschouwelijke overtuigingen; gegevens over ras of etnische afkomst; gegevens over lidmaatschap van een vakbond; gegevens over gezondheid; gegevens over politieke opvattingen|
+|Mogelijke waarden|gegevens over religieuze of levensbeschouwelijke overtuigingen; biometrische gegevens met het oog op de unieke identificatie van een persoon; gegevens over ras of etnische afkomst; gegevens over gezondheid; genetische gegevens; gegevens over iemands seksueel gedrag of seksuele gerichtheid; gegevens over lidmaatschap van een vakbond; gegevens over politieke opvattingen|
 
 ## Classificatie Type Persoonsgegevens {#TClassificatie-Type-Persoonsgegevens}
 
@@ -622,7 +600,7 @@
 |Toelichting|[Classificatie Type Persoonsgegevens](#TClassificatie_Type_Persoonsgegevens)  heeft waarde  [classificatie_type_pg_waarde](#Tclassificatie_type_pg_waarde)|
 |Eigenschap van|[Classificatie Type Persoonsgegevens](#TClassificatie-Type-Persoonsgegevens)|
 |Type|[classificatie_type_pg_waarde](#Tclassificatie-type-pg-waarde)|
-|Mogelijke waarden|bevat gevoelige persoonsgegevens; bevat strafrechtelijke persoonsgegevens; bevat gewone persoonsgegevens; bevat bijzondere persoonsgegevens; bevat nationale identificatienummers|
+|Mogelijke waarden|bevat gevoelige persoonsgegevens; bevat strafrechtelijke persoonsgegevens; bevat bijzondere persoonsgegevens; bevat nationale identificatienummers; bevat gewone persoonsgegevens|
 
 ## Classificatie Verantwoordingsbelang {#TClassificatie-Verantwoordingsbelang}
 
@@ -639,7 +617,7 @@
 |Toelichting|[Classificatie Verantwoordingsbelang](#TClassificatie_Verantwoordingsbelang)  [classificatie_verantwbelang_waarde](#Tclassificatie_verantwbelang_waarde)|
 |Eigenschap van|[Classificatie Verantwoordingsbelang](#TClassificatie-Verantwoordingsbelang)|
 |Type|[classificatie_verantwbelang_waarde](#Tclassificatie-verantwbelang-waarde)|
-|Mogelijke waarden|geen verantwoordingsbelang; ja, moet tijdelijk worden bewaard; ja, de termijn is afhankelijk van de context; ja, moet blijvend worden bewaard|
+|Mogelijke waarden|ja, moet blijvend worden bewaard; geen verantwoordingsbelang; ja, de termijn is afhankelijk van de context; ja, moet tijdelijk worden bewaard|
 
 ### Classificatie Verantwoordingsbelang heeft context {#TClassificatie-Verantwoordingsbelang-heeft-context}
 
@@ -681,7 +659,7 @@
 |Toelichting|[Classificatietype](#TClassificatietype)  hoort bij  [classificatiesoortnaam](#Tclassificatiesoortnaam)|
 |Eigenschap van|[Classificatietype](#TClassificatietype)|
 |Type|[classificatiesoortnaam](#Tclassificatiesoortnaam)|
-|Mogelijke waarden|Gegevensclassificatie; Gegevenskenmerk; Verwerkingsbelang|
+|Mogelijke waarden|Verwerkingsbelang; Gegevenskenmerk; Gegevensclassificatie|
 
 ### classificatietypenaam {#TClassificatietype-classificatietypenaam}
 
@@ -689,7 +667,7 @@
 |-|-|
 |Eigenschap van|[Classificatietype](#TClassificatietype)|
 |Type|[classificatietypenaam](#Tclassificatietypenaam)|
-|Mogelijke waarden|Classificatie BIV Beschikbaarheid; Classificatie BIV Integriteit; Classificatie Politiegegevens; Classificatie Continuïteitsbelang; Classificatie Tenuitvoerleggingsgegevens; Classificatie BIV Vertrouwelijkheid; Classificatie Rubriceringsniveau; Classificatie Basisbeveiligingsniveau (BBN); Classificatie Persoonsgegevens; Classificatie Strafvorderlijke Gegevens; Classificatie Vitaal Belang; Classificatie AKI-gegevens; Classificatie Gerechtelijke Strafgegevens; Classificatie Justitiële Gegevens; Classificatie Verantwoordingsbelang|
+|Mogelijke waarden|Classificatie BIV Beschikbaarheid; Classificatie Justitiële Gegevens; Classificatie BIV Vertrouwelijkheid; Classificatie Politiegegevens; Classificatie Verantwoordingsbelang; Classificatie Gerechtelijke Strafgegevens; Classificatie Rubriceringsniveau; Classificatie AKI-gegevens; Classificatie BIV Integriteit; Classificatie Basisbeveiligingsniveau (BBN); Classificatie Tenuitvoerleggingsgegevens; Classificatie Persoonsgegevens; Classificatie Vitaal Belang; Classificatie Continuïteitsbelang; Classificatie Strafvorderlijke Gegevens|
 
 ## DPIA {#TDPIA}
 
@@ -752,15 +730,6 @@
 |Toelichting|[Persoon](#TPersoon)  in  [Functie in organisatorische eenheid van partij](#TFunctie_in_organisatorische_eenheid_van_partij)|
 |Rollen|[Functionaris in relatie met Functie in organisatorische eenheid van partij](#TFunctionaris-Functie-in-organisatorische-eenheid-van-partij), [Functionaris in relatie met Persoon](#TFunctionaris-Persoon)|
 |Relatie met|[[Functionaris]  is accountable voor  [Organisatorische activiteit]](#TAccountable-Functionaris-bij-Organisatorische-Activiteit), [[Functionaris]  speelt rol bij  [Organisatorische activiteit]](#TResponsible-Functionaris-bij-Organisatorische-Activiteit)|
-
-## Gebruiksafspraak {#TGebruiksafspraak}
-
-|{: .def}||
-|-|-|
-|Begrip|[Gebruiksafspraak](#gebruiksafspraak)|
-|Toelichting|[Gegevensverwerking](#TGegevensverwerking)  volgt  [Afspraak](#TAfspraak)|
-|Rollen|[Gebruiksafspraak in relatie met Afspraak](#TGebruiksafspraak-Afspraak), [Gebruiksafspraak in relatie met Gegevensverwerking](#TGebruiksafspraak-Gegevensverwerking)|
-|Relatie met|[[Openbaarmakingsbeperking]  wordt geborgd in  [Gebruiksafspraak]](#TOpenbaarmakingsbeperking-wordt-geborgd-in-Gebruiksafspraak)|
 
 ## Gebruiksbeperking {#TGebruiksbeperking}
 
@@ -957,7 +926,7 @@
 |Toelichting|het type van  [Gegevenstype](#TGegevenstype)  is  [waarde waardetype gegevenstype](#Twaarde_waardetype_gegevenstype)|
 |Eigenschap van|[Gegevenstype](#TGegevenstype)|
 |Type|[waarde waardetype gegevenstype](#Twaarde-waardetype-gegevenstype)|
-|Mogelijke waarden|Time; Blob; Double; Duration; String; Decimal; Float; Integer; Byte; Boolean; DateTime; List; Date; Categorical|
+|Mogelijke waarden|Categorical; DateTime; Byte; Date; String; Double; Decimal; List; Time; Duration; Float; Blob; Integer; Boolean|
 
 ### gegevenstype code {#TGegevenstype-gegevenstype-code}
 
@@ -1006,7 +975,7 @@
 |Subtype(s)|[Gegevensverwerking met KGE vastleggingsplicht](#TGegevensverwerking-met-KGE-vastleggingsplicht), [Ontvangende gegevensverwerking](#TOntvangende-gegevensverwerking), [Gegevensdeling](#TGegevensdeling), [Mogelijk interne of externe gegevensverwerking](#TMogelijk-interne-of-externe-gegevensverwerking), [Toegangsverlening](#TToegangsverlening), [Afsluitende gegevensverwerking](#TAfsluitende-gegevensverwerking), [Gegevensverwerking persoonsgegevens](#TGegevensverwerking-persoonsgegevens)|
 |Kenmerken|[Gebruikt gegevensverwerking een algoritmische toepassing of AI-systeem](#TGebruikt-gegevensverwerking-een-algoritmische-toepassing-of-AI-systeem), [Gegevensverwerking heeft beschrijving](#TGegevensverwerking-heeft-beschrijving), [Gegevensverwerking heeft naam](#TGegevensverwerking-heeft-naam), [Gegevensverwerkingstype](#TGegevensverwerkingstype), [Verwerkingsdoeleinde gegevensverwerking](#TVerwerkingsdoeleinde-gegevensverwerking), [gegevensverwerking code](#TGegevensverwerking-gegevensverwerking-code)|
 |Rollen|[[Aanvullend kader]  is van toepassing op  [Gegevensverwerking]](#TAanvullend-Kader-is-van-toepassing-op-Gegevensverwerking), [[Gegevensverwerking]  heeft  [Classificatie]](#TGegevensverwerking-heeft-Classificatie), [[Gegevensverwerking]  verwerkt gegevens in organisatorische activiteit  [Organisatorische activiteit]](#TGegevensverwerking-bij-Organisatorische-Activiteit), [[Gegevensverwerking]  verwerkt gegevensset met  [Gegevenssetspecificatie]](#TGegevensverwerking-verwerkt-gespecificeerde-Gegevensset)|
-|Relatie met|[Gebruiksafspraak in relatie met Gegevensverwerking](#TGebruiksafspraak-Gegevensverwerking), [Gegevensverwerking gebruikt Gegevenselement in relatie met Gegevensverwerking](#TGegevensverwerking-gebruikt-Gegevenselement-Gegevensverwerking), [Juridisch regime in relatie met Gegevensverwerking](#TJuridisch-regime-Gegevensverwerking)|
+|Relatie met|[Gegevensverwerking gebruikt Gegevenselement in relatie met Gegevensverwerking](#TGegevensverwerking-gebruikt-Gegevenselement-Gegevensverwerking), [Juridisch regime in relatie met Gegevensverwerking](#TJuridisch-regime-Gegevensverwerking), [Uitvoeringsregel in relatie met Gegevensverwerking](#TUitvoeringsregel-Gegevensverwerking)|
 
 ### Verwerkingsdoeleinde gegevensverwerking {#TVerwerkingsdoeleinde-gegevensverwerking}
 
@@ -1046,7 +1015,7 @@
 |Toelichting|t.b.v.  [Gegevensverwerking](#TGegevensverwerking)  is er  [algoritmische toepassing of AI-systeem](#Talgoritmische_toepassing_of_AI-systeem)|
 |Eigenschap van|[Gegevensverwerking](#TGegevensverwerking)|
 |Type|[algoritmische toepassing of AI-systeem](#Talgoritmische-toepassing-of-AI-systeem)|
-|Mogelijke waarden|nee, geen van beide; ja, algoritmische toepassing; ja, AI-systeem|
+|Mogelijke waarden|nee, geen van beide; ja, AI-systeem; ja, algoritmische toepassing|
 
 ### Gegevensverwerkingstype {#TGegevensverwerkingstype}
 
@@ -1056,7 +1025,7 @@
 |Toelichting|gegevensverwerking  [Gegevensverwerking](#TGegevensverwerking)  heeft gegevensverwerkingstype  [gegevensverwerkingstypenaam](#Tgegevensverwerkingstypenaam)|
 |Eigenschap van|[Gegevensverwerking](#TGegevensverwerking)|
 |Type|[gegevensverwerkingstypenaam](#Tgegevensverwerkingstypenaam)|
-|Mogelijke waarden|ontvangen; publiceren; vernietigen; overbrengen; raadplegen; verstrekken; verzamelen; creëren; toegangsverlening|
+|Mogelijke waarden|toegangsverlening; verstrekken; overbrengen; vernietigen; verzamelen; creëren; raadplegen; publiceren; ontvangen|
 
 ## Gegevensverwerking gebruikt Gegevenselement {#TGegevensverwerking-gebruikt-Gegevenselement}
 
@@ -1232,7 +1201,7 @@
 |-|-|
 |Begrip|[Openbaarmakingsbeperking](#openbaarmakingsbeperking)|
 |Kenmerken|[openbaarmakingsbeperkingnaam](#TOpenbaarmakingsbeperking-openbaarmakingsbeperkingnaam)|
-|Rollen|[[Openbaarmakingsbeperking]  is opgelegd op grond van  [Wet- en Regelgeving]](#TOpenbaarmakingsbeperkingsgrond), [[Openbaarmakingsbeperking]  wordt geborgd in  [Gebruiksafspraak]](#TOpenbaarmakingsbeperking-wordt-geborgd-in-Gebruiksafspraak)|
+|Rollen|[[Openbaarmakingsbeperking]  is opgelegd op grond van  [Wet- en Regelgeving]](#TOpenbaarmakingsbeperkingsgrond), [[Openbaarmakingsbeperking]  wordt geborgd in  [Uitvoeringsregel]](#TOpenbaarmakingsbeperking-wordt-geborgd-in-Uitvoeringsregel)|
 |Relatie met|[[Besluit Beperking Openbaarheid (BBO)]  legt  [Openbaarmakingsbeperking]  op](#TOpenbaarmakingsbeperkingbesluit-legt-Openbaarmakingsbeperking-op)|
 
 ### openbaarmakingsbeperkingnaam {#TOpenbaarmakingsbeperking-openbaarmakingsbeperkingnaam}
@@ -1406,6 +1375,28 @@
 |Supertype|[Partij](#TPartij)|
 |Relatie met|[[Organisatorische activiteit]  vindt plaats binnen  [Rechtspersoon]](#TOrganisatorische-Activiteit-vindt-plaats-in-Rechtspersoon), [[Organisatorische activiteit] [Rechtspersoon]](#TRechtspersoon-verantwoordelijk-voor-Organisatorische-activiteit)|
 
+## Regel {#TRegel}
+
+|{: .def}||
+|-|-|
+|Kenmerken|[Regel beschrijving](#TRegel-beschrijving), [regelnaam](#TRegel-regelnaam)|
+|Relatie met|[Uitvoeringsregel in relatie met Regel](#TUitvoeringsregel-Regel)|
+
+### Regel beschrijving {#TRegel-beschrijving}
+
+|{: .def}||
+|-|-|
+|Toelichting|[Regel](#TRegel)  is:  [regelbeschrijving](#Tregelbeschrijving)|
+|Eigenschap van|[Regel](#TRegel)|
+|Type|[regelbeschrijving](#Tregelbeschrijving)|
+
+### regelnaam {#TRegel-regelnaam}
+
+|{: .def}||
+|-|-|
+|Eigenschap van|[Regel](#TRegel)|
+|Type|CharacterString|
+
 ## Selectielijst {#TSelectielijst}
 
 |{: .def}||
@@ -1476,7 +1467,16 @@
 |Toelichting|toegangsverlening  [Toegangsverlening](#TToegangsverlening)  verleend recht  [verleend recht](#Tverleend_recht)|
 |Eigenschap van|[Toegangsverlening](#TToegangsverlening)|
 |Type|[verleend recht](#Tverleend-recht)|
-|Mogelijke waarden|raadplegen; raadplegen en bewerken; bewerken|
+|Mogelijke waarden|raadplegen; bewerken; raadplegen en bewerken|
+
+## Uitvoeringsregel {#TUitvoeringsregel}
+
+|{: .def}||
+|-|-|
+|Begrip|[Uitvoeringsregel](#uitvoeringsregel)|
+|Toelichting|[Gegevensverwerking](#TGegevensverwerking)  volgt  [Regel](#TRegel)|
+|Rollen|[Uitvoeringsregel in relatie met Gegevensverwerking](#TUitvoeringsregel-Gegevensverwerking), [Uitvoeringsregel in relatie met Regel](#TUitvoeringsregel-Regel)|
+|Relatie met|[[Openbaarmakingsbeperking]  wordt geborgd in  [Uitvoeringsregel]](#TOpenbaarmakingsbeperking-wordt-geborgd-in-Uitvoeringsregel)|
 
 ## Wet- en Regelgeving {#TWet-en-Regelgeving}
 
@@ -1555,20 +1555,6 @@
 |-|-|
 |Rol van|0..* [Functionaris](#TFunctionaris)|
 |Met|1..1 [Persoon](#TPersoon)|
-
-### Gebruiksafspraak in relatie met Afspraak {#TGebruiksafspraak-Afspraak}
-
-|{: .def}||
-|-|-|
-|Rol van|0..* [Gebruiksafspraak](#TGebruiksafspraak)|
-|Met|1..1 [Afspraak](#TAfspraak)|
-
-### Gebruiksafspraak in relatie met Gegevensverwerking {#TGebruiksafspraak-Gegevensverwerking}
-
-|{: .def}||
-|-|-|
-|Rol van|0..* [Gebruiksafspraak](#TGebruiksafspraak)|
-|Met|1..1 [Gegevensverwerking](#TGegevensverwerking)|
 
 ### Gegevensset heeft Classificatie in relatie met Classificatie {#TGegevensset-heeft-Classificatie-Classificatie}
 
@@ -1674,6 +1660,20 @@
 |-|-|
 |Rol van|0..* [Selectielijst omvat Informatieobjectsoort In Organisatorische Activiteit](#TSelectielijst-omvat-Informatieobjectsoort-In-Organisatorische-Activiteit)|
 |Met|1..1 [Selectielijst](#TSelectielijst)|
+
+### Uitvoeringsregel in relatie met Gegevensverwerking {#TUitvoeringsregel-Gegevensverwerking}
+
+|{: .def}||
+|-|-|
+|Rol van|0..* [Uitvoeringsregel](#TUitvoeringsregel)|
+|Met|1..1 [Gegevensverwerking](#TGegevensverwerking)|
+
+### Uitvoeringsregel in relatie met Regel {#TUitvoeringsregel-Regel}
+
+|{: .def}||
+|-|-|
+|Rol van|0..* [Uitvoeringsregel](#TUitvoeringsregel)|
+|Met|1..1 [Regel](#TRegel)|
 
 ### [Aanvullend kader]  is van toepassing op  [Gegevensverwerking] {#TAanvullend-Kader-is-van-toepassing-op-Gegevensverwerking}
 
@@ -1971,13 +1971,13 @@
 |Rol van|0..* [Openbaarmakingsbeperking](#TOpenbaarmakingsbeperking)|
 |Met|0..1 [Wet- en Regelgeving](#TWet-en-Regelgeving)|
 
-### [Openbaarmakingsbeperking]  wordt geborgd in  [Gebruiksafspraak] {#TOpenbaarmakingsbeperking-wordt-geborgd-in-Gebruiksafspraak}
+### [Openbaarmakingsbeperking]  wordt geborgd in  [Uitvoeringsregel] {#TOpenbaarmakingsbeperking-wordt-geborgd-in-Uitvoeringsregel}
 
 |{: .def}||
 |-|-|
-|Toelichting|[Openbaarmakingsbeperking](#TOpenbaarmakingsbeperking)  wordt geborgd in  [Gebruiksafspraak](#TGebruiksafspraak)|
+|Toelichting|[Openbaarmakingsbeperking](#TOpenbaarmakingsbeperking)  wordt geborgd in  [Uitvoeringsregel](#TUitvoeringsregel)|
 |Rol van|0..* [Openbaarmakingsbeperking](#TOpenbaarmakingsbeperking)|
-|Met|0..* [Gebruiksafspraak](#TGebruiksafspraak)|
+|Met|0..* [Uitvoeringsregel](#TUitvoeringsregel)|
 
 ### [Organisatorische activiteit]  bestaat uit  [Deelprocestype] {#TOrganisatorische-Activiteit-bestaat-uit-Deelprocestype}
 
@@ -2093,12 +2093,6 @@
 
 ## Waardetypering en referentielijsten
 
-### afspraakbeschrijving {#Tafspraakbeschrijving}
-
-|{: .def}||
-|-|-|
-|Gebaseerd op|CharacterString|
-
 ### begrippenkadernaam {#Tbegrippenkadernaam}
 
 |{: .def}||
@@ -2192,6 +2186,12 @@
 
 |{: .def}||
 |-|-|
+
+### regelbeschrijving {#Tregelbeschrijving}
+
+|{: .def}||
+|-|-|
+|Gebaseerd op|CharacterString, |
 
 ### toelichting {#Ttoelichting}
 

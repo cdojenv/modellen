@@ -1,5 +1,9 @@
 # Wijzigingen t.o.v. vorige versie(s)
 
+## Versie 1.0.0
+
+Deze versie is gebaseerd op het beleid v1.0.0 wat is goedgekeurd door de CIO Raad.
+
 ## Versie 0.9.5
 
 Deze versie is gebaseerd op het voorlopig beleid v0.9.5

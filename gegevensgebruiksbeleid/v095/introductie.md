@@ -24,7 +24,7 @@ Hiervoor leggen we de volgende zaken vast:
 * De [classificatie](#classificatie)s van de organisatorische activiteit, de gegevensverwerking en de gegevens (zie [Classificaties](#IntroClassificaties));
 * De manier waarop duurzame toegankelijkheid wordt geborgd, door de relatie met de [selectielijst](#selectielijst) (zie [Duurzame toegankelijkheid](#IntroDuurzameToegankelijkheid)).
 
-Als de gegevensverwerking een [gegevensverwerking persoonsgegevens](#TGegevensverwerking-persoonsgegevens) is, dan leggen we ook de gegevens vast over een eventuele [DPIA](#dpia) (zie [Persoonsgegevens en DPIA](#IntroPersoonsgegevensEnDPIA)).
+Als de gegevensverwerking een [gegevensverwerking persoonsgegevens](#TGegevensverwerking-persoonsgegevens) is, dan leggen we ook de categorieën betrokkenen en een [DPIA](#dpia) of [pre-scan DPIA](#TPre-scan-DPIA) vast (zie [Persoonsgegevens en DPIA](#IntroPersoonsgegevensEnDPIA)).
 
 ## Organisatorische activiteit {#IntroOrganisatorischeActiviteit}
 
@@ -33,6 +33,7 @@ Gegevens worden nooit zomaar verwerkt. Een gegevensverwerking vindt altijd plaat
 Een [organisatorische activiteit](#organisatorische-activiteit) wordt uniek gekenmerkt door een code en heeft altijd een naam. Verder leggen we vast:
 
 * De [partij](#TPartij) die verantwoordelijk is voor de organisatorische activiteit. Er is altijd precies één verantwoordelijke partij. Andere partijen kunnen bij de activiteit betrokken zijn.
+* De [functionaris](#TFunctionaris) die eindverantwoordelijk (*accountable*) is voor de organisatorische activiteit en het juist en volledig registreren en onderhouden ervan. Iedere organisatorische activiteit heeft precies één accountable functionaris. Deze kan een uitvoeringsverantwoordelijke (*responsible*) aanstellen; deze tweede rol is optioneel.
 * De [grondslag van de organisatorische activiteit](#grondslag-van-organisatorische-activiteit): de reden waarom de activiteit bestaat. Elke organisatorische activiteit heeft minimaal één grondslag. Dit wordt verder uitgewerkt in de paragraaf [Motivatie](#IntroMotivatie).
 * De [wet- en regelgeving](#TWet-en-Regelgeving) waaraan de organisatorische activiteit onderhevig is. Dat kan meer dan één wet zijn, bijvoorbeeld de [[AVG]] én de [[Archiefwet]].
 * De [gegevensverwerking](#gegevensverwerking)en die binnen de organisatorische activiteit plaatsvinden. Een organisatorische activiteit kan niet worden uitgevoerd zonder gegevens te verwerken, dus er is altijd minimaal één gegevensverwerking.
@@ -59,11 +60,10 @@ Daarnaast leggen we de volgende zaken vast:
 * De naam van de gegevensverwerking (verplicht);
 * De beschrijving van de gegevensverwerking (verplicht);
 * De [organisatorische activiteit](#organisatorische-activiteit)en waarin de gegevensverwerking gegevens verwerkt. Elke gegevensverwerking hoort bij minimaal één organisatorische activiteit;
-* Het [gegevensverwerkingstype](#gegevensverwerkingstype). Iedere gegevensverwerking heeft minimaal één gegevensverwerkingstype. Bij complexe gegevensverwerkingen kunnen meerdere typen tegelijk van toepassing zijn. Het gaat om de volgende typen:
+* Het [gegevensverwerkingstype](#gegevensverwerkingstype). Voor iedere soort gegevensverwerking leggen we precies één type vast. Het gaat om de volgende typen:
   * [creëren](#gegevensverwerkingstype-creeren);
   * [ontvangen](#gegevensverwerkingstype-ontvangen);
   * [verzamelen](#gegevensverwerkingstype-verzamelen);
-  * [bewerken](#gegevensverwerkingstype-bewerken);
   * [raadplegen](#gegevensverwerkingstype-raadplegen);
   * [toegangsverlening](#gegevensverwerkingstype-toegangsverlening);
   * [verstrekken](#gegevensverwerkingstype-verstrekken);
@@ -71,10 +71,9 @@ Daarnaast leggen we de volgende zaken vast:
   * [overbrengen](#gegevensverwerkingstype-overbrengen);
   * [vernietigen](#gegevensverwerkingstype-vernietigen).
 * Het [verwerkingsdoeleinde](#verwerkingsdoeleinde) van de gegevensverwerking: het doel waarvoor de organisatie de gegevens gebruikt. Daarmee kan eenvoudiger worden bepaald of een gegevensverwerking nog relevant, wenselijk en rechtmatig is als de omstandigheden veranderen;
-* Het [aanvullend kader](#aanvullend-kader) of de aanvullende kaders die van toepassing zijn op de gegevensverwerking, bijvoorbeeld op het gebied van sectorspecifieke wetgeving, openbaarmaking of hergebruik;
 * Of er wel of geen sprake is van [geautomatiseerde besluitvorming](#geautomatiseerde-besluitvorming) in de gegevensverwerking;
-* Het [juridisch regime](#juridisch-regime) waaronder de gegevensverwerking valt (zie [Juridisch regime](#IntroJuridischRegime));
-* De [gebruiksafspraken](#gebruiksafspraak) die de gegevensverwerking volgt (zie [Afspraken](#IntroAfspraken));
+* Het [juridisch regime](#juridisch-regime), oftewel de wettelijke kaders waaronder de gegevensverwerking valt (zie [Juridisch regime](#IntroJuridischRegime));
+* De [gebruiksafspraken](#gebruiksafspraak) die de gegevensverwerking volgt. Dit zijn de concrete uitvoeringsregels; zodra zij formeel zijn vastgelegd, bijvoorbeeld in een convenant, gelden zij als [aanvullend kader](#aanvullend-kader) (zie [Afspraken](#IntroAfspraken));
 * De [classificatie](#classificatie)s van de gegevensverwerking (zie [Classificaties](#IntroClassificaties));
 * De [gegevenssetspecificatie](#TGegevenssetspecificatie)s van de gegevenssets die in de gegevensverwerking worden verwerkt (zie [Gegevensspecificatie](#IntroGegevensspecificatie)).
 
@@ -100,9 +99,9 @@ Als in een gegevensverwerking persoonsgegevens worden verwerkt, dan is die gegev
 
 Bij een gegevensverwerking persoonsgegevens leggen we vast welke [categorieën betrokkenen](#TCategorie-betrokkenen) bij de gegevensverwerking zijn, bijvoorbeeld medewerkers, slachtoffers of verdachten. Een [betrokkene](#betrokkene) is een natuurlijk persoon over wie de gegevens gaan. Voor elke categorie betrokkenen leggen we vast of die categorie kwetsbaar is of niet. Kwetsbaarheid van de betrokkenen is een van de criteria die bepalen of een DPIA nodig is.
 
-Een organisatorische activiteit met een gegevensverwerking persoonsgegevens is een [organisatorische activiteit persoonsgegevens](#TOrganisatorische-activiteit-persoonsgegevens). Voor zo'n activiteit is er hooguit één [DPIA](#dpia), en elke DPIA hoort bij precies één organisatorische activiteit persoonsgegevens. Een DPIA wordt uniek gekenmerkt door een DPIA-code. Bij de DPIA leggen we vast op welke gegevensverwerkingen persoonsgegevens de DPIA betrekking heeft.
+Een organisatorische activiteit met een gegevensverwerking persoonsgegevens is een [organisatorische activiteit persoonsgegevens](#TOrganisatorische-activiteit-persoonsgegevens). Voor zo'n activiteit leggen we een [DPIA](#dpia) of een [pre-scan DPIA](#TPre-scan-DPIA) vast. Een pre-scan DPIA bepaalt of een DPIA nodig is; is al een DPIA uitgevoerd, dan is geen pre-scan nodig. Beide kunnen wel naast elkaar voorkomen. Voor zo'n activiteit is er hooguit één DPIA, en elke DPIA hoort bij precies één organisatorische activiteit persoonsgegevens. Een DPIA wordt uniek gekenmerkt door een DPIA-code. De pre-scan DPIA wordt uniek gekenmerkt door een pre-scan-DPIA-code. Bij de DPIA leggen we vast op welke gegevensverwerkingen persoonsgegevens de DPIA betrekking heeft.
 
-De inhoud van de DPIA zelf valt buiten dit model. Die wordt beschreven in de [[DPIA]].
+De inhoud van de DPIA en de uitkomst en opvolging van de pre-scan DPIA vallen buiten dit model. Die worden beschreven in de [[DPIA]].
 
 ## Afspraken {#IntroAfspraken}
 
@@ -194,6 +193,10 @@ Het begrippenkader verbindt de semantiek met de gegevensspecificatie: een begrip
 
 *Voorbeeld: het gegevenstype "leeftijdsgroep" in de gegevensset over jeugdcriminaliteit krijgt zijn betekenis van het begrip "jeugdige" uit een begrippenkader over het jeugdstrafrecht.*
 
+## Kritieke gegevenselementen {#IntroKritiekeGegevenselementen}
+
+Sommige [gegevenselementen](#TGegevenselement) zijn kritiek omdat zij nodig zijn om te voldoen aan wet- en regelgeving of essentieel zijn voor het beoogde gebruik binnen een organisatorische activiteit. Als dat het geval is, leggen we bij de betreffende [gegevensverwerking met KGE-vastleggingsplicht](#TGegevensverwerking-met-KGE-vastleggingsplicht) vast welk gegevenselement wordt gebruikt. Ieder gegevenselement wordt door een [gegevenstype](#gegevenstype) gespecificeerd. Daarmee blijft inzichtelijk welk gegevenstype in welke gebruikscontext een kritiek gegevenselement is.
+
 ## Gebruiksbeperking {#IntroGebruiksbeperking}
 
 Toegang tot informatie betekent nog niet dat je er alles mee mag doen. Een [gebruiksbeperking](#gebruiksbeperking) is een juridische, contractuele of beleidsmatige beperking op de handelingen die met een [informatieobject](#informatieobject) mogen worden verricht nadat toegang is verkregen. Gebruiksbeperkingen zijn onderdeel van het [gebruiksregime](#gebruiksregime) van de informatie.
@@ -250,7 +253,7 @@ Elk classificatietype heeft een verplichte waarde uit een vaste waardelijst. Het
 * [Classificatie BIV Beschikbaarheid](#TClassificatie-BIV-Beschikbaarheid), [Classificatie BIV Integriteit](#TClassificatie-BIV-Integriteit) en [Classificatie BIV Vertrouwelijkheid](#TClassificatie-BIV-Vertrouwelijkheid): telkens laag, midden of hoog.
 * [Classificatie Basisbeveiligingsniveau (BBN)](#TClassificatie-Basisbeveiligingsniveau-BBN): BBN1, BBN2 of BBN3.
 * [Classificatie Vitaal Belang](#TClassificatie-Vitaal-Belang): wel of geen vitaal belang.
-* [Classificatie Continuïteitsbelang](#TClassificatie-Continu-teitsbelang): kritiek, essentieel, ondersteunend of niet kritiek. Deze classificatie wordt met name gebruikt als procesclassificatie van een organisatorische activiteit.
+* [Classificatie Continuïteitsbelang](#TClassificatie-Continu-teitsbelang): kritisch strategisch, strategisch, bijdragend of ondersteunend. Deze classificatie wordt met name gebruikt als procesclassificatie van een organisatorische activiteit.
 * [Classificatie Verantwoordingsbelang](#TClassificatie-Verantwoordingsbelang): of de gegevens tijdelijk of blijvend moeten worden bewaard voor verantwoording, of dat de termijn afhangt van de context. Die context kan in een toelichting worden beschreven.
 
 *Voorbeeld: het gegevenstype "delict" in de gegevensset over jeugdcriminaliteit heeft een classificatie persoonsgegevens met de waarde "bevat persoonsgegevens", en een classificatie type persoonsgegevens met de waarde "bevat strafrechtelijke persoonsgegevens".*

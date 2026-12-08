@@ -144,7 +144,7 @@ Alternatieve aanduiding: *Openbaarmakingsbeperkingbesluit*
 
 > Het besluit waarmee een [openbaarmakingsbeperking](#openbaarmakingsbeperking) wordt opgelegd.
 
-Bron: , artikel 1.3, [[AWB]], , Website Nationaal Archief [[NationaalArchief]]
+Bron: kennisbank, openbaarheidsbeperkingen, [[NationaalArchief]], artikel 1.3, [[AWB]]
 
 Gerelateerd: [Openbaarmakingsbeperking](#openbaarmakingsbeperking)
 
@@ -220,7 +220,7 @@ Bron: Autoriteit Persoonsgegevens - DPIA APDPIA [[APDPIA]]
 
 ### Deelprocestype
 
-Alternatieve aanduiding: *werkproces; werkprocestype*
+Alternatieve aanduiding: *werkproces*, *werkprocestype*
 
 > Een deelprocestype typeert een deel van een [organisatorische activiteit](#organisatorische-activiteit) wat onder verantwoordelijkheid van één [bedrijfsfunctie](#bedrijfsfunctie) wordt uitgevoerd, gericht op het leveren van een deeldienst die een noodzakelijke of gewenste bijdrage levert aan een uiteindelijk aan de (interne of externe) afnemer te leveren producten en/of dienst(en).
 
@@ -306,22 +306,6 @@ Gerelateerd: [Algoritmische toepassing](#algoritmische-toepassing), [AI-systeem]
 
 Voorbeeld(en): De sluiting van de Maeslant-kering bij slecht weer en hoog water, het scannen en afwijzen of selecteren van CV's, automatische berekening verzekeringspremie, winkelprijzen op websites gebaseerd op winkelgedrag, acceptatie kredietaanvraag op basis van kredietscores, etc.
 
-### Gebruiksafspraak
-
-Alternatieve aanduiding: *Uitvoeringsregel*
-
-> Een afspraak omtrent het gebruik van de gegevens in de gegevensverwerking. Als dit formeel wordt vastgelegd wordt het [aanvullend kader](#aanvullend-kader).
-
-Toelichting: Dit betreft de afspraken en uitvoeringsregels waar partijen die de gegevens gebruiken, zoals derde partijen, verwerkers, et cetera, zich aan dienen te houden tijdens het gegevensgebruik. 
-
-Een gebruiksafspraak hoort als aanvullend kader bij de gegevensverwerking te worden geregistreerd zodra het in een convenant of dergelijke vorm is vastgelegd.
-
-Bron: JAGA Gegevensdelingsbeleid [[Gegevensdelingsbeleid]]
-
-Gerelateerd: [Aanvullend kader](#aanvullend-kader)
-
-Voorbeeld(en): Een mogelijke afspraak is bijvoorbeeld een [afspraak over bewaartermijnen](https://modellen.jenvgegevens.nl/gegevensdelingsbeleid/#afspraak-over-bewaartermijnen)
-
 ### Gebruiksbeperking
 
 > Een juridische, contractuele of beleidsmatige beperking op handelingen die met [informatieobject](#informatieobject)en mogen worden verricht nadat toegang is verkregen.
@@ -405,7 +389,7 @@ Gerelateerd: [Gegevensgebruik](#gegevensgebruik)
 
 ### Gegevenskwaliteit
 
-Alternatieve aanduiding: *Datakwaliteit; Informatiebetrouwbaarheid; Gegevensprecisie; Nauwkeurigheid van gegevens;*
+Alternatieve aanduiding: *Informatiebetrouwbaarheid*, *Gegevensprecisie*, *Nauwkeurigheid van gegevens*, *Datakwaliteit*
 
 > De mate waarin een geheel van eigenschappen en kenmerken van één of meer gegevens voldoet aan eisen.
 
@@ -437,7 +421,7 @@ Gerelateerd: [Gegevensmiddel](#gegevensmiddel)
 
 ### Gegevensset
 
-Alternatieve aanduiding: *gegevensverzameling; dataset*
+Alternatieve aanduiding: *gegevensverzameling*, *dataset*
 
 > Een gegevensset is een verzameling samenhangende gegevens die beheerd wordt door één organisatie en toegankelijk is via een daarvoor ingerichte voorziening.
 
@@ -609,7 +593,7 @@ Gerelateerd: [Mogelijk interne of externe gegevensverwerking](#mogelijk-interne-
 
 ### Juridisch regime
 
-Alternatieve aanduiding: *Rechtsregime;Gebruiksregime;Wettelijk kader*
+Alternatieve aanduiding: *Wettelijk kader*, *Gebruiksregime*, *Rechtsregime*
 
 > Het geheel aan juridische regelgeving van een bepaalde Staat die op een bepaalde kwestie van toepassing is. In dit beleid gaat het daarbij specifiek om de wet- en regelgeving die van toepassing is op een gegevensverwerking.
 
@@ -686,7 +670,7 @@ De geldigheid van de beperking moet worden vastgelegd: wanneer deze start, eindi
 
 De herbeoordeling van de beperking moet worden geregistreerd: wanneer herziening moet plaatsvinden, door wie, en wat de uitkomst was van elke herziening. Er moet verder worden vastgelegd welke regimes van invloed zijn op geheimhouding en/of openbaarmaking. Alle wijzigingen op de beperking moeten verder worden bijgehouden: wie heeft wat gewijzigd aan de beperking op welk moment?
 
-Bron: , Website Nationaal Archief [[NationaalArchief]], 
+Bron: kennisbank, openbaarheidsbeperkingen, [[NationaalArchief]]
 
 Gerelateerd: [Beperkingsgrond](#beperkingsgrond), [Informatieobject](#informatieobject)
 
@@ -704,7 +688,7 @@ De aanvraag VOG is mogelijk gesplitst in meerdere deelprocestypen: het afhandele
 
 ### Organisatorische doelstelling
 
-Alternatieve aanduiding: *gebruikersdoel; gebruikersdoeleind*
+Alternatieve aanduiding: *gebruikersdoeleind*, *gebruikersdoel*
 
 > Een organisatorische doelstelling is een doelstelling van de organisatie om te voldoen aan wet- en regelgeving, of aan een andere eis die de omgeving of de eigen organisatie oplegt (een motivatie). Het is het doel waarvoor een organisatie een [organisatorische activiteit](#organisatorische-activiteit) onderneemt en beschrijft het resultaat wat men daarmee wil (motivatie) of moet (wet- en regelgeving) bereiken.
 
@@ -787,6 +771,24 @@ Bron: JAGA Gegevenstyperingsbeleid [[Gegevenstyperingsbeleid]]
 
 Gerelateerd: [Logisch gegevensmodel](#logisch-gegevensmodel)
 
+### Uitvoeringsregel
+
+Alternatieve aanduiding: *Gebruiksafspraak*
+
+> Een regel die bepaalt hoe het gebruik van de gegevens in de gegevensverwerking wordt uitgevoerd. Als dit formeel wordt vastgelegd wordt het [aanvullend kader](#aanvullend-kader).
+
+Toelichting: Dit betreft de uitvoeringsregels waar partijen die de gegevens gebruiken, zoals derde partijen, verwerkers, et cetera, zich aan dienen te houden tijdens het gegevensgebruik. 
+
+Een uitvoeringsregel hoort als aanvullend kader bij de gegevensverwerking te worden geregistreerd zodra het in een convenant of dergelijke vorm is vastgelegd.
+
+*Wordt deze uitvoeringsregel afgesproken met een andere partij, dan wordt ook wel de term gebruiksafspraak gebruikt.*
+
+Bron: JAGA Gegevensdelingsbeleid [[Gegevensdelingsbeleid]]
+
+Gerelateerd: [Aanvullend kader](#aanvullend-kader)
+
+Voorbeeld(en): Een mogelijke uitvoeringsregel is bijvoorbeeld een regel over de termijn waarbinnen gegevens moeten worden verwijderd.
+
 ### Verwerkingsdoeleinde
 
 > Het doel waarvoor een organisatie gegevens gebruikt.
@@ -809,8 +811,7 @@ Bron: JAGA Gegevenstyperingsbeleid [[Gegevenstyperingsbeleid]]
 
 ### Waardering
 
-Alternatieve aanduiding: *Bewaartermijn
-Vernietigingstermijn*
+Alternatieve aanduiding: *Vernietigingstermijn*, *Bewaartermijn*
 
 > Een toekenning van een bewaringssoort (tijdelijk of blijvend) en een termijn waarop dan eventueel wordt vernietigd, aan een informatieobjectsoort die ontstaat in een [organisatorische activiteit](#organisatorische-activiteit). Alle informatieobjecten en bijbehorende gegevenssets die voldoen aan die informatieobjectsoort vallen onder deze waardering.
 

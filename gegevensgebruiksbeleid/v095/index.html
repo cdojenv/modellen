@@ -6,8 +6,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content="Informatiemodel voor het gegevensgebruiksbeleid" />
     <title>Informatiemodel voor het gegevensgebruiksbeleid</title>
+    <link rel="stylesheet" href="respec-theme.css" />
     <script src="localbiblio.js" class="remove"></script>
     <script src="postprocess.js" class="remove"></script>
+    <script class="remove">
+      // Gebruik altijd de systeemvoorkeur; een eerder opgeslagen keuze telt niet mee.
+      localStorage.setItem("tr-theme", "auto");
+    </script>
     <script class="remove">
       // All config options at https://respec.org/docs/
       var respecConfig = {
@@ -64,10 +69,14 @@
           },
         ],
         lint: false,
+        // Geen codeblokken in deze publicatie: voorkom de ongebruikte highlight-worker.
+        noHighlightCSS: true,
+        // Dit is geen W3C-publicatie; laat daarom het standaard W3C-logo weg.
+        logos: [],
         postProcess: [markupDefTables],
       };
     </script>
-    <script src="https://www.w3.org/Tools/respec/respec-w3c" class="remove" defer></script>
+    <script src="vendor/respec/respec-w3c.js" class="remove" defer></script>
     <script defer>
       // Override the "Latest Recommendation" text in dt element
       // This is a workaround for the fact that the l10n key is not applied to this document but only works inside the W3C Respec context.
