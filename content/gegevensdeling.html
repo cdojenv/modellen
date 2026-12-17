@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="nl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Toelichting metamodel gegevensdelingsbeleid</title>
+    <script
+      src="https://www.w3.org/Tools/respec/respec-w3c"
+      class="remove"
+      defer
+    ></script>
+  </head>
+  <body>
+    <h2>Toelichting metamodel gegevensdelingsbeleid</h2>
+    <h3>Inleiding</h3>
+    <p>
+      Het <a href="https://modellen.jenvgegevens.nl/gegevensdelingsbeleid/">metamodel gegevensdelingsbeleid</a> is een
+      gegevensmodel van de belangrijkste elementen uit het gegevensdelingsbeleid, wat er op gericht is om gestructureerd
+      aan te geven hoe de gegevensdelingsafspraken kunnen worden vastgelegd in een administratie. De administratie omvat
+      de afspraken zoals vastgelegd in een gegevensleveringsprotocol,  maar ook de onderliggende specificatie(s) van de
+      gegevensleverset(s) die worden gedeeld. In het onderstaande diagram wordt getoond hoe de belangrijkste begrippen
+      zich tot elkaar verhouden. Deze lichten we vervolgens toe:
+    </p>
+    <p>
+      <img
+        src="../assets/images/metamodel-gegevensdelingsbeleid.png"
+        alt="Diagram van de relaties tussen de begrippen in het metamodel gegevensdelingsbeleid"
+        width="900"
+        height="1004"
+        style="max-width: 100%; height: auto; background-color: white"
+      />
+    </p>
+    <h3>Begrippen</h3>
+    <h4>Gegevensdeling</h4>
+    <p>
+      Met een gegevensdeling doelen we op het delen van gegevens tussen twee partijen, met het oog op het gezamenlijk of
+      individueel gebruik van die gegevens op basis van vrijwillige overeenkomsten, het Unierecht of het nationale
+      recht, waarbij ten minste één van de betrokken partijen een organisatieonderdeel van het Ministerie van Justitie
+      &amp; Veiligheid is.&#x27;Delen&#x27; wordt ruim geïnterpreteerd en kent daarmee verschillende
+      verschijningsvormen, zoals het doorgeven, leveren, uitwisselen, overdragen, verspreiden, verstrekken of anderszins
+      ter beschikking stellen. Over een gegevensdeling maken we organisatorische afspraken, die we vastleggen in een
+      <a href="../gegevensdelingsbeleid/index.html#gegevensleveringsprotocol">gegevensleveringsprotocol</a>. We maken
+      ook afspraken over de betekenis van de gegevens en de manier waarop de gegevensdeling technisch verloopt. Die
+      afspraken leggen we vast in één of meer
+      <a href="../gegevensdelingsbeleid/index.html#gegevensleversetspecificatie">gegevensleversetspecificaties</a> ,
+      gebundeld in een
+      <a href="../gegevensdelingsbeleid/index.html#gegevensleveringsspecificatie">gegevensleveringsspecificatie</a>.
+    </p>
+    <h4>Gegevensleveringsprotocol</h4>
+    <p>
+      Een gegevensleveringsprotocol is het geheel van regels en (organisatorische) afspraken dat van toepassing is op
+      een <a href="../gegevensdelingsbeleid/index.html#gegevensdeling">gegevensdeling</a>. Voor een gegevensdeling moet
+      dus een gegevensleveringsprotocol (GLP) worden opgesteld en afgesproken. Het opstellen van een
+      gegevensleveringsprotocol zorgt voor een waarborg dat er duidelijke en vastgelegde overeenstemming is tussen twee
+      partijen over de wijze van samenwerking en manier van gegevensdeling. Daarnaast zorgt het voor de vastlegging van
+      een aantal basisafspraken.
+    </p>
+    <h4>Gegevensleveringsspecificatie</h4>
+    <p>
+      Een gegevensleveringsspecificatie (GLS) specificeert de technische en semantische eigenschappen die van toepassing
+      zijn op een <a href="../gegevensdelingsbeleid/index.html#gegevensdeling">gegevensdeling</a>. Het gaat hier om de
+      afspraken en eigenschappen die bij verstrekker en ontvanger bekend moeten zijn om de gegevensdeling operationeel
+      goed te laten verlopen en te kunnen voldoen aan de verantwoordelijkheden en verplichtingen die beide partijen met
+      elkaar afspreken. Naast de semantische eigenschappen van de gegevens (zoals betekenis, ontologie, identificerende
+      eigenschappen en de risico’s in de gegevens) gaat het ook om de technische eigenschappen van de levering zoals
+      frequentie, timing, en technische formaten. Een gegevensleveringsspecificatie mag in iedere willekeurige vorm
+      worden vastgelegd mits de inhoudelijke vereisten zoals beschreven in het gegevensdelingsbeleid hierin terugkomen.
+      Een gegevensleveringsspecificatie heeft altijd een onderliggend
+      <a href="../gegevensdelingsbeleid/index.html#begrippenkader">begrippenkader</a>, waarin de
+      <a href="../gegevensdelingsbeleid/index.html#TBegrippenkader-omvat-Term">begrippen en termen</a> worden
+      gedefinieerd die relevant zijn voor de gegevensdeling. Een gegevensleveringsspecificatie heeft ook altijd een
+      onderliggend <a href="../gegevensdelingsbeleid/index.html#logisch-gegevensmodel">logisch gegevensmodel</a>, waarin
+      de <a href="../gegevensdelingsbeleid/index.html#gegevenstype">gegevenstypen</a> worden beschreven. Een
+      gegevensleveringsspecificatie omvat altijd één of meer
+      <a href="../gegevensdelingsbeleid/index.html#gegevensleversetspecificatie">gegevensleversetspecificatie</a>(s).
+    </p>
+    <h4>Begrippenkader</h4>
+    <p>
+      Bij een gegevensleveringsspecificatie hoort een begrippenkader. Een begrippenkader is een verzameling van
+      begrippen (termen) die in de context van de gegevensdeling relevant zijn. We gebruiken voor het beschrijven en
+      publiceren van begrippenkaders
+      <a href="https://jenvgegevens.pleio.nl/wiki/view/2540725f-2f5b-4320-87e3-f856c32e0dd6/standaard-voor-het-beschrijven-van-begrippen-nl-sbb">de NL-SBB standaard</a>.
+    </p>
+    <h4>Term</h4>
+    <p>
+      Een term of begrip is een definitie van de betekenis van een woord dat wordt gebruikt in de context van een
+      gegevensdeling. Het gaat om het beschrijven van de betekenis van begrippen die de betrokken partijen verschillend
+      zouden kunnen opvatten.
+    </p>
+    <h4>Gegevensleversetspecificatie</h4>
+    <p>
+      Een gegevensleversetspecificatie beschrijft (specificeert) alle kenmerken van een gegevensleverset (een
+      verzameling gegevens die als één geheel worden geleverd), zowel de vorm als de bijbehorende afspraken, die
+      noodzakelijk zijn om de gegevensdeling conform het gegevensdelingsbeleid te kunnen uitvoeren. Een
+      gegevensleversetspecificatie omvat een beschrijving van een gegevensleverset, in de vorm van een logisch
+      gegevensmodel, evenals de afspraken die gelden voor de levering van die specifieke gegevensleverset zoals
+      bijvoorbeeld de filtering en selectie van gegevens.
+    </p>
+    <h4>Logisch gegevensmodel</h4>
+    <p>
+      Een logisch gegevensmodel is een beschrijving van de lay-out van een gegevensleverset in een vorm die is gebaseerd
+      op wiskundige principes (het “logisch” komt van “logica”), conform de beschrijving in
+      <a href="https://jenvgegevens.pleio.nl/wiki/view/a7b4feb6-b50e-49d8-b3a8-60d83a7b5879/metamodel-voor-informatie-modellering-mim">de MIM-standaard</a>.
+      Het beschrijft de <a href="../gegevensdelingsbeleid/index.html#gegevenstype">gegevenstypen</a> in de
+      gegevensleverset, en in principe ook hun onderlinge relaties en identificerende kenmerken. Het metamodel voorziet
+      op dit moment alleen in de vastlegging van de gegevenstypen.
+    </p>
+    <h4>Gegevenstype</h4>
+    <p>
+      Een gegevenstype definieert het type van een verzameling gegevens met gelijke eigenschappen. Het beschrijft en
+      normeert een eigenschap van een klasse objecten in de werkelijkheid. Aan een gegevenstype kan dus een eenduidige
+      begripsdefinitie worden gekoppeld, de
+      <a href="../gegevensdelingsbeleid/index.html#TBegrippenkader-omvat-Term">term</a>, onafhankelijk van mogelijk
+      verschillende fysieke implementaties. Een gegevenstype is een abstract concept, en beschrijft géén fysieke data.
+      Een gegevenstype kan worden beschreven door de naam, zoals “woonadres” of “straatnaam”, wat meestal voldoet voor
+      een conceptueel model. Voor volledige typering in een logisch gegevensmodel zijn de beperkingen op de mogelijke
+      waarden echter noodzakelijk. Die beperkingen vormen het domein van de mogelijke waarden die de gegevens kunnen
+      hebben, het waardetype. Het gebruik van het concept gegevenstype is handig, omdat één type gegeven fysiek op
+      ontelbare manieren kan worden gerepresenteerd, met verschillende waardetypes en benamingen die niet altijd
+      beschrijvend zijn. Maar ieder van deze fysieke implementaties beschrijft hetzelfde gegevenstype, met dezelfde
+      definitie.
+    </p>
+    <h4>Gegevensmiddelspecificatie</h4>
+    <p>
+      Een gegevensmiddelspecificatie is een volledige beschrijving van de inhoud en samenstelling van een
+      gegevensmiddel. Bij het uitleveren van gegevensmiddelen zoals bestanden moeten er afspraken worden gemaakt over de
+      omgang met het gegevensmiddel. Dit kan gaan om scheidingstekens, manier van omgang met datums en decimalen, of de
+      omgang met speciale tekens zoals “{})\ en diakrieten. Voor andere gegevensmiddelen kunnen er andere specifieke
+      afspraken nodig zijn. Daarnaast moeten natuurlijk de individuele gegevenselementen worden aangeduid, en waar deze
+      dan precies binnen het gegevensmiddel te vinden zijn. De gegevensmiddelspecificatie omvat daarom zowel de
+      afspraken over de omgang met het gegevensmiddel, als de afspraken over de vorm in een
+      <a href="../gegevensdelingsbeleid/index.html#technisch-gegevensmodel">technisch gegevensmodel</a>.
+    </p>
+    <h4>Technisch gegevensmodel</h4>
+    <p>
+      Een technisch gegevensmodel is een beschrijving van de lay-out van het gegevensmiddel in de vorm waarin het wordt
+      overgedragen. Het beschrijft de <a href="../gegevensdelingsbeleid/index.html#gegevensveld">gegevensvelden</a> in
+      het <a href="../gegevensdelingsbeleid/index.html#gegevensmiddel">gegevensmiddel</a>. De vorm van een technisch
+      gegevensmodel kan sterk verschillen per gegevensmiddeltype en is daarom niet voor te schrijven. Zogenaamde
+      metadata hoort hier ook bij: voetregels, kopregels, totaaltellingen die onderdeel zijn van de gegevensmiddelen
+      zijn net zozeer onderdeel van het technisch gegevensmodel als alle andere gegevens in een gegevensmiddel.
+    </p>
+    <h4>Gegevensveld</h4>
+    <p>
+      Een gegevensveld in een
+      <a href="../gegevensdelingsbeleid/index.html#technisch-gegevensmodel">technisch gegevensmodel</a> duidt een
+      specifieke locatie aan binnen een gegevensmiddel waarin een bepaalde soort informatie of data-element wordt
+      opgeslagen. Het vertegenwoordigt de kleinste eenheid van data die betekenisvol is binnen de context van de
+      beschrijving van het gegevensmiddel. De beschrijving van een gegevensveld heeft een aantal kenmerken,
+      vergelijkbaar met de beschrijving van de
+      <a href="../gegevensdelingsbeleid/index.html#gegevenstype">gegevenstypen</a> in een
+      <a href="../gegevensdelingsbeleid/index.html#logisch-gegevensmodel">logisch gegevensmodel</a>.
+    </p>
+    <p>
+      Tot slot, de complete uitgebreide naslag van deze uitwerkingen zijn via deze
+      <a href="https://modellen.jenvgegevens.nl/gegevensdelingsbeleid/" target="_blank" rel="noopener">link</a> te
+      bekijken.
+    </p>
+  </body>
+</html>
